@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: 511a7b977b9fb004d9b79edb65f40b07
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7994014498234605798
+    second: tower_guard_post_ranger_sheet_0
+  - first:
+      213: -6481364052583065510
+    second: tower_guard_post_ranger_sheet_1
+  - first:
+      213: 2464272930761353235
+    second: tower_guard_post_ranger_sheet_2
+  - first:
+      213: -7131337900475792200
+    second: tower_guard_post_ranger_sheet_3
+  - first:
+      213: -829921764785530097
+    second: tower_guard_post_ranger_sheet_4
+  - first:
+      213: 321197515056333434
+    second: tower_guard_post_ranger_sheet_5
+  - first:
+      213: 2210990052385326580
+    second: tower_guard_post_ranger_sheet_6
+  - first:
+      213: -5687908295182451086
+    second: tower_guard_post_ranger_sheet_7
+  - first:
+      213: -6946126909082622617
+    second: tower_guard_post_ranger_sheet_8
+  - first:
+      213: 6797732128662563338
+    second: tower_guard_post_ranger_sheet_9
+  - first:
+      213: 6093324533048756342
+    second: tower_guard_post_ranger_sheet_10
+  - first:
+      213: 764562494251055681
+    second: tower_guard_post_ranger_sheet_11
+  - first:
+      213: 4393990076591503740
+    second: tower_guard_post_ranger_sheet_12
+  - first:
+      213: -3041100376993871015
+    second: tower_guard_post_ranger_sheet_13
+  - first:
+      213: -7607427655487098750
+    second: tower_guard_post_ranger_sheet_14
+  - first:
+      213: -2830083710974330202
+    second: tower_guard_post_ranger_sheet_15
+  - first:
+      213: -12275674653886261
+    second: tower_guard_post_ranger_sheet_16
+  - first:
+      213: 7929775479953554397
+    second: tower_guard_post_ranger_sheet_17
+  - first:
+      213: -599436998952939750
+    second: tower_guard_post_ranger_sheet_18
+  - first:
+      213: 6661806063280639613
+    second: tower_guard_post_ranger_sheet_19
+  - first:
+      213: 5945876023373131340
+    second: tower_guard_post_ranger_sheet_20
+  - first:
+      213: 966071426812102721
+    second: tower_guard_post_ranger_sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 828
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f576ffa2e8f0190800000000000000
+      internalID: -7994014498234605798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 831
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58dcc1ebb19d06a0800000000000000
+      internalID: -6481364052583065510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 828
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31824ab9c2bd23220800000000000000
+      internalID: 2464272930761353235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 826
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b44cd486f5680d90800000000000000
+      internalID: -7131337900475792200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 572
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bd7925d868b74f0800000000000000
+      internalID: -829921764785530097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72cbab207f157400800000000000000
+      internalID: 321197515056333434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f589520db30fae10800000000000000
+      internalID: 2210990052385326580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 572
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ef6a69a8d7011b0800000000000000
+      internalID: -5687908295182451086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765295bd0666a9f90800000000000000
+      internalID: -6946126909082622617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a2137ea55665e50800000000000000
+      internalID: 6797732128662563338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 316
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6784b850166df8450800000000000000
+      internalID: 6093324533048756342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 316
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14abb66a9854c9a00800000000000000
+      internalID: 764562494251055681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 316
+        width: 159
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79f3ddb1b69afc30800000000000000
+      internalID: 4393990076591503740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 316
+        width: 159
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b49fec157dbc5d0800000000000000
+      internalID: -3041100376993871015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 316
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280753c6adcfc6690800000000000000
+      internalID: -7607427655487098750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 316
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa71cafbd589b8d0800000000000000
+      internalID: -2830083710974330202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 60
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc870e4c65364dff0800000000000000
+      internalID: -12275674653886261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 62
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddbfb3709c83c0e60800000000000000
+      internalID: 7929775479953554397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 64
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f0f24b93f5ea7f0800000000000000
+      internalID: -599436998952939750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 65
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ec26c915d737c50800000000000000
+      internalID: 6661806063280639613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 67
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4eeaab9dbef38250800000000000000
+      internalID: 5945876023373131340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_ranger_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 69
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1484ace18dc286d00800000000000000
+      internalID: 966071426812102721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tower_guard_post_ranger_sheet_0: -7994014498234605798
+      tower_guard_post_ranger_sheet_1: -6481364052583065510
+      tower_guard_post_ranger_sheet_10: 6093324533048756342
+      tower_guard_post_ranger_sheet_11: 764562494251055681
+      tower_guard_post_ranger_sheet_12: 4393990076591503740
+      tower_guard_post_ranger_sheet_13: -3041100376993871015
+      tower_guard_post_ranger_sheet_14: -7607427655487098750
+      tower_guard_post_ranger_sheet_15: -2830083710974330202
+      tower_guard_post_ranger_sheet_16: -12275674653886261
+      tower_guard_post_ranger_sheet_17: 7929775479953554397
+      tower_guard_post_ranger_sheet_18: -599436998952939750
+      tower_guard_post_ranger_sheet_19: 6661806063280639613
+      tower_guard_post_ranger_sheet_2: 2464272930761353235
+      tower_guard_post_ranger_sheet_20: 5945876023373131340
+      tower_guard_post_ranger_sheet_21: 966071426812102721
+      tower_guard_post_ranger_sheet_3: -7131337900475792200
+      tower_guard_post_ranger_sheet_4: -829921764785530097
+      tower_guard_post_ranger_sheet_5: 321197515056333434
+      tower_guard_post_ranger_sheet_6: 2210990052385326580
+      tower_guard_post_ranger_sheet_7: -5687908295182451086
+      tower_guard_post_ranger_sheet_8: -6946126909082622617
+      tower_guard_post_ranger_sheet_9: 6797732128662563338
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

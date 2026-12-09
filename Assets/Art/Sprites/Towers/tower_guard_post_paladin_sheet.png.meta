@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: 767c8a6cb7bd907458bc295e9aac9b99
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2991524160663053849
+    second: tower_guard_post_paladin_sheet_0
+  - first:
+      213: 1787115871590707724
+    second: tower_guard_post_paladin_sheet_1
+  - first:
+      213: -9150879581602093340
+    second: tower_guard_post_paladin_sheet_2
+  - first:
+      213: -6860872324265286708
+    second: tower_guard_post_paladin_sheet_3
+  - first:
+      213: 4576839801727354505
+    second: tower_guard_post_paladin_sheet_4
+  - first:
+      213: 2493993765677494335
+    second: tower_guard_post_paladin_sheet_5
+  - first:
+      213: -2510795965167256371
+    second: tower_guard_post_paladin_sheet_6
+  - first:
+      213: 3014659730146224218
+    second: tower_guard_post_paladin_sheet_7
+  - first:
+      213: -2488879366649883433
+    second: tower_guard_post_paladin_sheet_8
+  - first:
+      213: 3806394551326758795
+    second: tower_guard_post_paladin_sheet_9
+  - first:
+      213: 4623396647492893921
+    second: tower_guard_post_paladin_sheet_10
+  - first:
+      213: -2179193891383653316
+    second: tower_guard_post_paladin_sheet_11
+  - first:
+      213: 5830125512514012943
+    second: tower_guard_post_paladin_sheet_12
+  - first:
+      213: -5643604795411127949
+    second: tower_guard_post_paladin_sheet_13
+  - first:
+      213: -4352183146289016454
+    second: tower_guard_post_paladin_sheet_14
+  - first:
+      213: 1977544621699280952
+    second: tower_guard_post_paladin_sheet_15
+  - first:
+      213: 637315703236826166
+    second: tower_guard_post_paladin_sheet_16
+  - first:
+      213: -1832937189396274636
+    second: tower_guard_post_paladin_sheet_17
+  - first:
+      213: 1456079058484345030
+    second: tower_guard_post_paladin_sheet_18
+  - first:
+      213: -6344894323288751133
+    second: tower_guard_post_paladin_sheet_19
+  - first:
+      213: -2920848270627316038
+    second: tower_guard_post_paladin_sheet_20
+  - first:
+      213: 6248359753026910750
+    second: tower_guard_post_paladin_sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 828
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e91eaa20a8fb76d0800000000000000
+      internalID: -2991524160663053849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 831
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0270aaaa6c1dc810800000000000000
+      internalID: 1787115871590707724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 828
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e66b34018b810180800000000000000
+      internalID: -9150879581602093340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 826
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3ebd6b8f849c0a0800000000000000
+      internalID: -6860872324265286708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 572
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98604dfec83348f30800000000000000
+      internalID: 4576839801727354505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30fe3bbd127c9220800000000000000
+      internalID: 2493993765677494335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dccb8b85f5cd72dd0800000000000000
+      internalID: -2510795965167256371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 572
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a586a0e5d0936d920800000000000000
+      internalID: 3014659730146224218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4d8061769b57dd0800000000000000
+      internalID: -2488879366649883433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8750d26da703d430800000000000000
+      internalID: 3806394551326758795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 316
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ecbb8d41ca992040800000000000000
+      internalID: 4623396647492893921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 316
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c406f93b2f1c1e0800000000000000
+      internalID: -2179193891383653316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 316
+        width: 159
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f070759a344c8e050800000000000000
+      internalID: 5830125512514012943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 316
+        width: 159
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37124d4f653eda1b0800000000000000
+      internalID: -5643604795411127949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 316
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a715000cc70f993c0800000000000000
+      internalID: -4352183146289016454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 316
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830bedf1b56a17b10800000000000000
+      internalID: 1977544621699280952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 60
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6349535614338d800800000000000000
+      internalID: 637315703236826166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 62
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432ae6a66591096e0800000000000000
+      internalID: -1832937189396274636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 64
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c838d56038053410800000000000000
+      internalID: 1456079058484345030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 65
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e34bfaca3862f7a0800000000000000
+      internalID: -6344894323288751133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 67
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abed17229ff0777d0800000000000000
+      internalID: -2920848270627316038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_guard_post_paladin_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 69
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a34041712a6b650800000000000000
+      internalID: 6248359753026910750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tower_guard_post_paladin_sheet_0: -2991524160663053849
+      tower_guard_post_paladin_sheet_1: 1787115871590707724
+      tower_guard_post_paladin_sheet_10: 4623396647492893921
+      tower_guard_post_paladin_sheet_11: -2179193891383653316
+      tower_guard_post_paladin_sheet_12: 5830125512514012943
+      tower_guard_post_paladin_sheet_13: -5643604795411127949
+      tower_guard_post_paladin_sheet_14: -4352183146289016454
+      tower_guard_post_paladin_sheet_15: 1977544621699280952
+      tower_guard_post_paladin_sheet_16: 637315703236826166
+      tower_guard_post_paladin_sheet_17: -1832937189396274636
+      tower_guard_post_paladin_sheet_18: 1456079058484345030
+      tower_guard_post_paladin_sheet_19: -6344894323288751133
+      tower_guard_post_paladin_sheet_2: -9150879581602093340
+      tower_guard_post_paladin_sheet_20: -2920848270627316038
+      tower_guard_post_paladin_sheet_21: 6248359753026910750
+      tower_guard_post_paladin_sheet_3: -6860872324265286708
+      tower_guard_post_paladin_sheet_4: 4576839801727354505
+      tower_guard_post_paladin_sheet_5: 2493993765677494335
+      tower_guard_post_paladin_sheet_6: -2510795965167256371
+      tower_guard_post_paladin_sheet_7: 3014659730146224218
+      tower_guard_post_paladin_sheet_8: -2488879366649883433
+      tower_guard_post_paladin_sheet_9: 3806394551326758795
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

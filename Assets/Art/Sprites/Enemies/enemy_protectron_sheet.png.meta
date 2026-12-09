@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: 8949a7e209808484bb8bc7fcabc198fe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4409383885792616729
+    second: enemy_protectron_sheet_0
+  - first:
+      213: -813656046332505973
+    second: enemy_protectron_sheet_1
+  - first:
+      213: -637358947283438680
+    second: enemy_protectron_sheet_2
+  - first:
+      213: -9019256652718831311
+    second: enemy_protectron_sheet_3
+  - first:
+      213: 4959255253946406373
+    second: enemy_protectron_sheet_4
+  - first:
+      213: 1231653599025535518
+    second: enemy_protectron_sheet_5
+  - first:
+      213: -4169781160027177444
+    second: enemy_protectron_sheet_6
+  - first:
+      213: 5718417473352536597
+    second: enemy_protectron_sheet_7
+  - first:
+      213: -1744456698512419124
+    second: enemy_protectron_sheet_8
+  - first:
+      213: -2728645934953047302
+    second: enemy_protectron_sheet_9
+  - first:
+      213: 8727820542133120421
+    second: enemy_protectron_sheet_10
+  - first:
+      213: -574658161829441333
+    second: enemy_protectron_sheet_11
+  - first:
+      213: 5078176247186455889
+    second: enemy_protectron_sheet_12
+  - first:
+      213: 5767526380847356507
+    second: enemy_protectron_sheet_13
+  - first:
+      213: -724838413049604486
+    second: enemy_protectron_sheet_14
+  - first:
+      213: -8668044933780738507
+    second: enemy_protectron_sheet_15
+  - first:
+      213: 7038564978257501652
+    second: enemy_protectron_sheet_16
+  - first:
+      213: 352540052330002859
+    second: enemy_protectron_sheet_17
+  - first:
+      213: -4143237335675601692
+    second: enemy_protectron_sheet_18
+  - first:
+      213: -7758432808777088304
+    second: enemy_protectron_sheet_19
+  - first:
+      213: 7499955038391816262
+    second: enemy_protectron_sheet_20
+  - first:
+      213: -6307471339459231474
+    second: enemy_protectron_sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 795
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eedff0c7b8bec2c0800000000000000
+      internalID: -4409383885792616729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 798
+        width: 131
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b809005032055b4f0800000000000000
+      internalID: -813656046332505973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 795
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3f0c01a65a727f0800000000000000
+      internalID: -637358947283438680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 793
+        width: 131
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1398d944cd925d280800000000000000
+      internalID: -9019256652718831311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 539
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e517f1d060d2d440800000000000000
+      internalID: 4959255253946406373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 538
+        width: 136
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a9f383c66b71110800000000000000
+      internalID: 1231653599025535518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 538
+        width: 136
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1eb67d9026f126c0800000000000000
+      internalID: -4169781160027177444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 539
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51290900566eb5f40800000000000000
+      internalID: 5718417473352536597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 538
+        width: 136
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6dd1f00e17ac7e0800000000000000
+      internalID: -1744456698512419124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 538
+        width: 136
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa5f49aaf6e12ad0800000000000000
+      internalID: -2728645934953047302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ada3358a827f1970800000000000000
+      internalID: 8727820542133120421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc090ec42776608f0800000000000000
+      internalID: -574658161829441333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15dff58346e497640800000000000000
+      internalID: 5078176247186455889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ad91b8fae5a0050800000000000000
+      internalID: 5767526380847356507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76de9ebd4bd0f5f0800000000000000
+      internalID: -724838413049604486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53eefd8de0be4b780800000000000000
+      internalID: -8668044933780738507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 27
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd1b894e810ea160800000000000000
+      internalID: 7038564978257501652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 23
+        width: 143
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba93a3c4f4974e400800000000000000
+      internalID: 352540052330002859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 26
+        width: 151
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec7be258934086c0800000000000000
+      internalID: -4143237335675601692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 36
+        width: 181
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d20b136772845490800000000000000
+      internalID: -7758432808777088304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 52
+        width: 203
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640deb6fe51351860800000000000000
+      internalID: 7499955038391816262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_protectron_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 73
+        width: 213
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0143943c3c5778a0800000000000000
+      internalID: -6307471339459231474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      enemy_protectron_sheet_0: -4409383885792616729
+      enemy_protectron_sheet_1: -813656046332505973
+      enemy_protectron_sheet_10: 8727820542133120421
+      enemy_protectron_sheet_11: -574658161829441333
+      enemy_protectron_sheet_12: 5078176247186455889
+      enemy_protectron_sheet_13: 5767526380847356507
+      enemy_protectron_sheet_14: -724838413049604486
+      enemy_protectron_sheet_15: -8668044933780738507
+      enemy_protectron_sheet_16: 7038564978257501652
+      enemy_protectron_sheet_17: 352540052330002859
+      enemy_protectron_sheet_18: -4143237335675601692
+      enemy_protectron_sheet_19: -7758432808777088304
+      enemy_protectron_sheet_2: -637358947283438680
+      enemy_protectron_sheet_20: 7499955038391816262
+      enemy_protectron_sheet_21: -6307471339459231474
+      enemy_protectron_sheet_3: -9019256652718831311
+      enemy_protectron_sheet_4: 4959255253946406373
+      enemy_protectron_sheet_5: 1231653599025535518
+      enemy_protectron_sheet_6: -4169781160027177444
+      enemy_protectron_sheet_7: 5718417473352536597
+      enemy_protectron_sheet_8: -1744456698512419124
+      enemy_protectron_sheet_9: -2728645934953047302
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

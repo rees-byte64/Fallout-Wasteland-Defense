@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: a9229a42498a1d3479a756a89fc5a6f7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8781477255987195646
+    second: enemy_mirelurk_sheet_0
+  - first:
+      213: 7110295248422749897
+    second: enemy_mirelurk_sheet_1
+  - first:
+      213: -1911842715046243149
+    second: enemy_mirelurk_sheet_2
+  - first:
+      213: -2720959868010998602
+    second: enemy_mirelurk_sheet_3
+  - first:
+      213: 6171956393180964335
+    second: enemy_mirelurk_sheet_4
+  - first:
+      213: 209509396674519299
+    second: enemy_mirelurk_sheet_5
+  - first:
+      213: -8588800001847261222
+    second: enemy_mirelurk_sheet_6
+  - first:
+      213: 8887084878301719495
+    second: enemy_mirelurk_sheet_7
+  - first:
+      213: 2637861384713917750
+    second: enemy_mirelurk_sheet_8
+  - first:
+      213: 5158967939442487920
+    second: enemy_mirelurk_sheet_9
+  - first:
+      213: 8034553597904019719
+    second: enemy_mirelurk_sheet_10
+  - first:
+      213: -7298723572128424102
+    second: enemy_mirelurk_sheet_11
+  - first:
+      213: 6743765811183794488
+    second: enemy_mirelurk_sheet_12
+  - first:
+      213: 2165102107575101292
+    second: enemy_mirelurk_sheet_13
+  - first:
+      213: 7202594466998793199
+    second: enemy_mirelurk_sheet_14
+  - first:
+      213: 3020120474681902342
+    second: enemy_mirelurk_sheet_15
+  - first:
+      213: 7520017934035339224
+    second: enemy_mirelurk_sheet_16
+  - first:
+      213: 3974892108920144692
+    second: enemy_mirelurk_sheet_17
+  - first:
+      213: -1726000921923191865
+    second: enemy_mirelurk_sheet_18
+  - first:
+      213: 3404640491180695446
+    second: enemy_mirelurk_sheet_19
+  - first:
+      213: 2697105697217123933
+    second: enemy_mirelurk_sheet_20
+  - first:
+      213: -7951232805497263696
+    second: enemy_mirelurk_sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 820
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efee94eb9031ed970800000000000000
+      internalID: 8781477255987195646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 823
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6c2624bd7dca260800000000000000
+      internalID: 7110295248422749897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 820
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b410471e25c775e0800000000000000
+      internalID: -1911842715046243149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 818
+        width: 198
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b45c139a653d3ad0800000000000000
+      internalID: -2720959868010998602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 564
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5a0c0a3a137a550800000000000000
+      internalID: 6171956393180964335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 564
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30124edafa358e200800000000000000
+      internalID: 209509396674519299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 564
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7050b57e37ec880800000000000000
+      internalID: -8588800001847261222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 564
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb6beb6c94455b70800000000000000
+      internalID: 8887084878301719495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 564
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635d79214f09b9420800000000000000
+      internalID: 2637861384713917750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 564
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072391ee106589740800000000000000
+      internalID: 5158967939442487920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 308
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701e7ebade7708f60800000000000000
+      internalID: 8034553597904019719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 308
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5fd389d499b5ba90800000000000000
+      internalID: -7298723572128424102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 308
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839b808764ba69d50800000000000000
+      internalID: 6743765811183794488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 308
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c67a67845ecfb0e10800000000000000
+      internalID: 2165102107575101292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 308
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe338aab181c4f360800000000000000
+      internalID: 7202594466998793199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 308
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6058c48029f99e920800000000000000
+      internalID: 3020120474681902342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 52
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d74ebed7787c5860800000000000000
+      internalID: 7520017934035339224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 42
+        width: 187
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43340bc2057a92730800000000000000
+      internalID: 3974892108920144692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 37
+        width: 171
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb75c66e430c08e0800000000000000
+      internalID: -1726000921923191865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 38
+        width: 170
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f9cb8fc76bf3f20800000000000000
+      internalID: 3404640491180695446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 44
+        width: 158
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d561f4c775b0e6520800000000000000
+      internalID: 2697105697217123933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_mirelurk_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 38
+        width: 143
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b927ed04eb87a190800000000000000
+      internalID: -7951232805497263696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      enemy_mirelurk_sheet_0: 8781477255987195646
+      enemy_mirelurk_sheet_1: 7110295248422749897
+      enemy_mirelurk_sheet_10: 8034553597904019719
+      enemy_mirelurk_sheet_11: -7298723572128424102
+      enemy_mirelurk_sheet_12: 6743765811183794488
+      enemy_mirelurk_sheet_13: 2165102107575101292
+      enemy_mirelurk_sheet_14: 7202594466998793199
+      enemy_mirelurk_sheet_15: 3020120474681902342
+      enemy_mirelurk_sheet_16: 7520017934035339224
+      enemy_mirelurk_sheet_17: 3974892108920144692
+      enemy_mirelurk_sheet_18: -1726000921923191865
+      enemy_mirelurk_sheet_19: 3404640491180695446
+      enemy_mirelurk_sheet_2: -1911842715046243149
+      enemy_mirelurk_sheet_20: 2697105697217123933
+      enemy_mirelurk_sheet_21: -7951232805497263696
+      enemy_mirelurk_sheet_3: -2720959868010998602
+      enemy_mirelurk_sheet_4: 6171956393180964335
+      enemy_mirelurk_sheet_5: 209509396674519299
+      enemy_mirelurk_sheet_6: -8588800001847261222
+      enemy_mirelurk_sheet_7: 8887084878301719495
+      enemy_mirelurk_sheet_8: 2637861384713917750
+      enemy_mirelurk_sheet_9: 5158967939442487920
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

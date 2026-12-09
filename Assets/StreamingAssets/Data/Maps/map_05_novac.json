@@ -1,0 +1,38 @@
+{
+  "id": "map_05_novac",
+  "name": "Novac Highway",
+  "shortName": "Novac",
+  "assetId": "map_05_novac",
+  "region": "Mojave Wasteland",
+  "briefing": "Hold the highway loop and ranger trail. The Deathclaw Matriarch leads the final rush.",
+  "startingCaps": 430,
+  "lives": 20,
+  "cropTop": 0.015,
+  "cropBottom": 0.048,
+  "waves": [
+    { "spawns": [{ "enemyId": "enemy_molerat", "count": 6, "lane": 0 }, { "enemyId": "enemy_bloatfly", "count": 5, "lane": 1 }] },
+    { "spawns": [{ "enemyId": "enemy_molerat", "count": 8, "lane": 0 }, { "enemyId": "enemy_fiend", "count": 4, "lane": 1 }, { "enemyId": "enemy_cazador", "count": 4, "lane": 1 }] },
+    { "spawns": [{ "enemyId": "enemy_cazador", "count": 6, "lane": 0 }, { "enemyId": "enemy_molerat", "count": 8, "lane": 1 }, { "enemyId": "enemy_fiend", "count": 4, "lane": 0 }] },
+    { "spawns": [{ "enemyId": "enemy_nightstalker", "count": 5, "lane": 0 }, { "enemyId": "enemy_cazador", "count": 6, "lane": 1 }, { "enemyId": "enemy_fiend", "count": 4, "lane": 1 }] },
+    { "spawns": [{ "enemyId": "enemy_giant_radscorpion", "count": 2, "lane": 0 }, { "enemyId": "enemy_deathclaw", "count": 1, "lane": 0 }, { "enemyId": "enemy_cazador", "count": 7, "lane": 1 }, { "enemyId": "enemy_molerat", "count": 8, "lane": 0 }] },
+    { "spawns": [{ "enemyId": "enemy_nightstalker", "count": 7, "lane": 1 }, { "enemyId": "enemy_giant_radscorpion", "count": 3, "lane": 0 }, { "enemyId": "enemy_fiend", "count": 4, "lane": 0 }] },
+    { "spawns": [{ "enemyId": "enemy_deathclaw", "count": 2, "lane": 1 }, { "enemyId": "enemy_giant_radscorpion", "count": 2, "lane": 1 }, { "enemyId": "enemy_cazador", "count": 8, "lane": 0 }, { "enemyId": "enemy_nightstalker", "count": 4, "lane": 1 }] },
+    { "spawns": [{ "enemyId": "enemy_albino_radscorpion", "count": 2, "lane": 0 }, { "enemyId": "enemy_giant_radscorpion", "count": 2, "lane": 0 }, { "enemyId": "enemy_deathclaw", "count": 3, "lane": 1 }, { "enemyId": "enemy_cazador", "count": 7, "lane": 0 }] },
+    { "spawns": [{ "enemyId": "enemy_nightstalker", "count": 8, "lane": 0 }, { "enemyId": "enemy_deathclaw", "count": 4, "lane": 1 }, { "enemyId": "enemy_albino_radscorpion", "count": 1, "lane": 0 }, { "enemyId": "enemy_giant_radscorpion", "count": 2, "lane": 0 }, { "enemyId": "enemy_fiend", "count": 6, "lane": 1 }] },
+    { "spawns": [{ "enemyId": "enemy_deathclaw", "count": 3, "lane": 0 }, { "enemyId": "boss_deathclaw_matriarch", "count": 1, "lane": 1 }, { "enemyId": "enemy_nightstalker", "count": 4, "lane": 0 }, { "enemyId": "enemy_giant_radscorpion", "count": 2, "lane": 0 }, { "enemyId": "enemy_cazador", "count": 7, "lane": 1 }] }
+  ],
+  "lanes": [
+    { "name": "Highway loop", "length": 14, "points": [{ "x": 0.13, "y": 0.025 }, { "x": 0.22, "y": 0.07 }, { "x": 0.30, "y": 0.13 }, { "x": 0.34, "y": 0.20 }, { "x": 0.29, "y": 0.27 }, { "x": 0.22, "y": 0.34 }, { "x": 0.24, "y": 0.41 }, { "x": 0.33, "y": 0.47 }, { "x": 0.43, "y": 0.52 }, { "x": 0.50, "y": 0.58 }, { "x": 0.50, "y": 0.66 }, { "x": 0.48, "y": 0.73 }, { "x": 0.50, "y": 0.80 }, { "x": 0.52, "y": 0.86 }] },
+    { "name": "Ranger trail", "length": 14, "points": [{ "x": 0.88, "y": 0.025 }, { "x": 0.78, "y": 0.07 }, { "x": 0.71, "y": 0.13 }, { "x": 0.67, "y": 0.20 }, { "x": 0.72, "y": 0.27 }, { "x": 0.79, "y": 0.34 }, { "x": 0.76, "y": 0.41 }, { "x": 0.67, "y": 0.47 }, { "x": 0.57, "y": 0.52 }, { "x": 0.50, "y": 0.58 }, { "x": 0.50, "y": 0.66 }, { "x": 0.52, "y": 0.73 }, { "x": 0.50, "y": 0.80 }, { "x": 0.48, "y": 0.86 }] }
+  ],
+  "foundations": [
+    { "point": { "x": 0.43, "y": 0.13 }, "coverage": [1.6, -1] },
+    { "point": { "x": 0.57, "y": 0.13 }, "coverage": [-1, 1.6] },
+    { "point": { "x": 0.16, "y": 0.30 }, "coverage": [4.0, -1] },
+    { "point": { "x": 0.84, "y": 0.30 }, "coverage": [-1, 4.0] },
+    { "point": { "x": 0.39, "y": 0.41 }, "coverage": [6.5, -1] },
+    { "point": { "x": 0.61, "y": 0.41 }, "coverage": [-1, 6.5] },
+    { "point": { "x": 0.34, "y": 0.68 }, "coverage": [10.0, 10.0] },
+    { "point": { "x": 0.66, "y": 0.75 }, "coverage": [12.0, 12.0] }
+  ]
+}

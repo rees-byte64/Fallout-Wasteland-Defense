@@ -1,0 +1,32 @@
+{
+  "id": "tower_guard_post_paladin",
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "fps": 12,
+  "pivot": {
+    "x": 0.5,
+    "y": 0.15
+  },
+  "clips": {
+    "idle": {
+      "row": 0,
+      "frames": 4,
+      "loop": true
+    },
+    "active": {
+      "row": 1,
+      "frames": 6,
+      "loop": true
+    },
+    "attack": {
+      "row": 2,
+      "frames": 6,
+      "loop": false
+    },
+    "upgrade": {
+      "row": 3,
+      "frames": 6,
+      "loop": false
+    }
+  }
+}

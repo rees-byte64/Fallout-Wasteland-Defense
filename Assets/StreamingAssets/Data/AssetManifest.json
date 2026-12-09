@@ -1,0 +1,246 @@
+{
+  "assets": [
+    {
+      "id": "tower_guard_post",
+      "category": "Towers",
+      "frameSize": 256
+    },
+    {
+      "id": "tower_guard_post_ranger",
+      "category": "Towers",
+      "frameSize": 256
+    },
+    {
+      "id": "tower_guard_post_paladin",
+      "category": "Towers",
+      "frameSize": 256
+    },
+    {
+      "id": "tower_ballistic",
+      "category": "Towers",
+      "frameSize": 256
+    },
+    {
+      "id": "tower_ballistic_minigun",
+      "category": "Towers",
+      "frameSize": 256
+    },
+    {
+      "id": "tower_ballistic_sniper",
+      "category": "Towers",
+      "frameSize": 256
+    },
+    {
+      "id": "tower_energy",
+      "category": "Towers",
+      "frameSize": 256
+    },
+    {
+      "id": "tower_energy_gatling",
+      "category": "Towers",
+      "frameSize": 256
+    },
+    {
+      "id": "tower_energy_plasma",
+      "category": "Towers",
+      "frameSize": 256
+    },
+    {
+      "id": "tower_explosive",
+      "category": "Towers",
+      "frameSize": 256
+    },
+    {
+      "id": "tower_explosive_fatman",
+      "category": "Towers",
+      "frameSize": 256
+    },
+    {
+      "id": "tower_explosive_thumpthump",
+      "category": "Towers",
+      "frameSize": 256
+    },
+    {
+      "id": "tower_cryo_chem",
+      "category": "Towers",
+      "frameSize": 256
+    },
+    {
+      "id": "tower_cryo_chem_cryolator",
+      "category": "Towers",
+      "frameSize": 256
+    },
+    {
+      "id": "tower_cryo_chem_flamer",
+      "category": "Towers",
+      "frameSize": 256
+    },
+    {
+      "id": "tower_robco",
+      "category": "Towers",
+      "frameSize": 256
+    },
+    {
+      "id": "tower_robco_securitron",
+      "category": "Towers",
+      "frameSize": 256
+    },
+    {
+      "id": "tower_robco_scavenger",
+      "category": "Towers",
+      "frameSize": 256
+    },
+    {
+      "id": "enemy_raider",
+      "category": "Enemies",
+      "frameSize": 256
+    },
+    {
+      "id": "enemy_ghoul",
+      "category": "Enemies",
+      "frameSize": 256
+    },
+    {
+      "id": "enemy_molerat",
+      "category": "Enemies",
+      "frameSize": 256
+    },
+    {
+      "id": "enemy_bloatfly",
+      "category": "Enemies",
+      "frameSize": 256
+    },
+    {
+      "id": "enemy_super_mutant",
+      "category": "Enemies",
+      "frameSize": 256
+    },
+    {
+      "id": "enemy_glowing_one",
+      "category": "Enemies",
+      "frameSize": 256
+    },
+    {
+      "id": "enemy_centaur",
+      "category": "Enemies",
+      "frameSize": 256
+    },
+    {
+      "id": "enemy_yao_guai",
+      "category": "Enemies",
+      "frameSize": 256
+    },
+    {
+      "id": "enemy_mirelurk",
+      "category": "Enemies",
+      "frameSize": 256
+    },
+    {
+      "id": "enemy_enclave",
+      "category": "Enemies",
+      "frameSize": 256
+    },
+    {
+      "id": "enemy_protectron",
+      "category": "Enemies",
+      "frameSize": 256
+    },
+    {
+      "id": "enemy_sentry_bot",
+      "category": "Enemies",
+      "frameSize": 256
+    },
+    {
+      "id": "enemy_albino_radscorpion",
+      "category": "Enemies",
+      "frameSize": 256
+    },
+    {
+      "id": "enemy_deathclaw",
+      "category": "Enemies",
+      "frameSize": 256
+    },
+    {
+      "id": "enemy_super_mutant_brute",
+      "category": "Enemies",
+      "frameSize": 256
+    },
+    {
+      "id": "boss_behemoth",
+      "category": "Enemies",
+      "frameSize": 512
+    },
+    {
+      "id": "boss_legate_lanius",
+      "category": "Enemies",
+      "frameSize": 512
+    },
+    {
+      "id": "hero_fawkes",
+      "category": "Heroes",
+      "frameSize": 256
+    },
+    {
+      "id": "hero_boone",
+      "category": "Heroes",
+      "frameSize": 256
+    },
+    {
+      "id": "hero_veronica",
+      "category": "Heroes",
+      "frameSize": 256
+    },
+    {
+      "id": "hero_ede",
+      "category": "Heroes",
+      "frameSize": 256
+    },
+    {
+      "id": "map_01_megaton",
+      "category": "Maps",
+      "frameSize": 0
+    },
+    {
+      "id": "map_02_rivet_city",
+      "category": "Maps",
+      "frameSize": 0
+    },
+    {
+      "id": "map_03_jefferson_memorial",
+      "category": "Maps",
+      "frameSize": 0
+    },
+    {
+      "id": "map_04_goodsprings",
+      "category": "Maps",
+      "frameSize": 0
+    },
+    {
+      "id": "map_05_novac",
+      "category": "Maps",
+      "frameSize": 0
+    },
+    {
+      "id": "map_06_hoover_dam",
+      "category": "Maps",
+      "frameSize": 0
+    },
+    {
+      "id": "map_07_camp_mccarran",
+      "category": "Maps",
+      "frameSize": 0
+    },
+    {
+      "id": "boss_mirelurk_king",
+      "category": "Enemies",
+      "frameSize": 0,
+      "cutout": true
+    },
+    {
+      "id": "boss_powder_ganger_demolisher",
+      "category": "Enemies",
+      "frameSize": 0,
+      "cutout": true
+    }
+  ]
+}

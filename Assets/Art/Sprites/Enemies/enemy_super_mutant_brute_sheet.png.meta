@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: 82e7f825097c6b24f8d5c78c999931c8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7451217826088481865
+    second: enemy_super_mutant_brute_sheet_0
+  - first:
+      213: -807134688495635839
+    second: enemy_super_mutant_brute_sheet_1
+  - first:
+      213: -3453652208190912555
+    second: enemy_super_mutant_brute_sheet_2
+  - first:
+      213: 911631509865490660
+    second: enemy_super_mutant_brute_sheet_3
+  - first:
+      213: -8963048492259680633
+    second: enemy_super_mutant_brute_sheet_4
+  - first:
+      213: -6805004533064933038
+    second: enemy_super_mutant_brute_sheet_5
+  - first:
+      213: 4562743250614393899
+    second: enemy_super_mutant_brute_sheet_6
+  - first:
+      213: 2781785979620388053
+    second: enemy_super_mutant_brute_sheet_7
+  - first:
+      213: 5831305786036464904
+    second: enemy_super_mutant_brute_sheet_8
+  - first:
+      213: -6916427247055029502
+    second: enemy_super_mutant_brute_sheet_9
+  - first:
+      213: -6226958725810964608
+    second: enemy_super_mutant_brute_sheet_10
+  - first:
+      213: 219605685822937576
+    second: enemy_super_mutant_brute_sheet_11
+  - first:
+      213: 4577536392111618114
+    second: enemy_super_mutant_brute_sheet_12
+  - first:
+      213: -569383846100090367
+    second: enemy_super_mutant_brute_sheet_13
+  - first:
+      213: -1976231687687753625
+    second: enemy_super_mutant_brute_sheet_14
+  - first:
+      213: 5386424822642364471
+    second: enemy_super_mutant_brute_sheet_15
+  - first:
+      213: -4950826975722375357
+    second: enemy_super_mutant_brute_sheet_16
+  - first:
+      213: -4206131468890307235
+    second: enemy_super_mutant_brute_sheet_17
+  - first:
+      213: -9204778048994248910
+    second: enemy_super_mutant_brute_sheet_18
+  - first:
+      213: -3158440489447929791
+    second: enemy_super_mutant_brute_sheet_19
+  - first:
+      213: -1844905914974601833
+    second: enemy_super_mutant_brute_sheet_20
+  - first:
+      213: -2437085747212861272
+    second: enemy_super_mutant_brute_sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 795
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 944ff04722b086760800000000000000
+      internalID: 7451217826088481865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 798
+        width: 131
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1827256f64b7cc4f0800000000000000
+      internalID: -807134688495635839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 795
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d789096d992210d0800000000000000
+      internalID: -3453652208190912555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 793
+        width: 131
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8e5973704c6ac00800000000000000
+      internalID: 911631509865490660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 539
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ed24272eadc9380800000000000000
+      internalID: -8963048492259680633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 538
+        width: 136
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251edbf7e64cf81a0800000000000000
+      internalID: -6805004533064933038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 538
+        width: 136
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c9e2edfce125f30800000000000000
+      internalID: 4562743250614393899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 539
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dc6f642c93ea9620800000000000000
+      internalID: 2781785979620388053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 538
+        width: 136
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d226187b5fce050800000000000000
+      internalID: 5831305786036464904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 538
+        width: 136
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bb378401ae300a0800000000000000
+      internalID: -6916427247055029502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087b40dd7066599a0800000000000000
+      internalID: -6226958725810964608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9d12e25323c0300800000000000000
+      internalID: 219605685822937576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2487c36881da68f30800000000000000
+      internalID: 4577536392111618114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102cb50a8642918f0800000000000000
+      internalID: -569383846100090367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760308520c30394e0800000000000000
+      internalID: -1976231687687753625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730d1f276dc60ca40800000000000000
+      internalID: 5386424822642364471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 27
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34775af98112b4bb0800000000000000
+      internalID: -4950826975722375357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 23
+        width: 143
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55833ec6b1d0a5c0800000000000000
+      internalID: -4206131468890307235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 26
+        width: 151
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2377269222f024080800000000000000
+      internalID: -9204778048994248910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 36
+        width: 181
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148ce36eb17fa24d0800000000000000
+      internalID: -3158440489447929791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 52
+        width: 203
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79dfbe558d39566e0800000000000000
+      internalID: -1844905914974601833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_super_mutant_brute_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 73
+        width: 213
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0c536dc6bbd2ed0800000000000000
+      internalID: -2437085747212861272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      enemy_super_mutant_brute_sheet_0: 7451217826088481865
+      enemy_super_mutant_brute_sheet_1: -807134688495635839
+      enemy_super_mutant_brute_sheet_10: -6226958725810964608
+      enemy_super_mutant_brute_sheet_11: 219605685822937576
+      enemy_super_mutant_brute_sheet_12: 4577536392111618114
+      enemy_super_mutant_brute_sheet_13: -569383846100090367
+      enemy_super_mutant_brute_sheet_14: -1976231687687753625
+      enemy_super_mutant_brute_sheet_15: 5386424822642364471
+      enemy_super_mutant_brute_sheet_16: -4950826975722375357
+      enemy_super_mutant_brute_sheet_17: -4206131468890307235
+      enemy_super_mutant_brute_sheet_18: -9204778048994248910
+      enemy_super_mutant_brute_sheet_19: -3158440489447929791
+      enemy_super_mutant_brute_sheet_2: -3453652208190912555
+      enemy_super_mutant_brute_sheet_20: -1844905914974601833
+      enemy_super_mutant_brute_sheet_21: -2437085747212861272
+      enemy_super_mutant_brute_sheet_3: 911631509865490660
+      enemy_super_mutant_brute_sheet_4: -8963048492259680633
+      enemy_super_mutant_brute_sheet_5: -6805004533064933038
+      enemy_super_mutant_brute_sheet_6: 4562743250614393899
+      enemy_super_mutant_brute_sheet_7: 2781785979620388053
+      enemy_super_mutant_brute_sheet_8: 5831305786036464904
+      enemy_super_mutant_brute_sheet_9: -6916427247055029502
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

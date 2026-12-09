@@ -1,0 +1,8 @@
+{
+  "name": "WastelandDefense.Runtime",
+  "rootNamespace": "WastelandDefense",
+  "references": [
+    "UnityEngine.UI"
+  ],
+  "autoReferenced": true
+}

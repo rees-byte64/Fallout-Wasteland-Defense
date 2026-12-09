@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: f7c7f95e7e8c26d48aa6b63473d35d5f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8944267393553531406
+    second: enemy_molerat_sheet_0
+  - first:
+      213: 2937429016083527896
+    second: enemy_molerat_sheet_1
+  - first:
+      213: 2208525936230104728
+    second: enemy_molerat_sheet_2
+  - first:
+      213: -904355458199576401
+    second: enemy_molerat_sheet_3
+  - first:
+      213: 4748270426340363552
+    second: enemy_molerat_sheet_4
+  - first:
+      213: 680545755145436515
+    second: enemy_molerat_sheet_5
+  - first:
+      213: 6370534209949775918
+    second: enemy_molerat_sheet_6
+  - first:
+      213: -4556848937381188534
+    second: enemy_molerat_sheet_7
+  - first:
+      213: -6864148517287880201
+    second: enemy_molerat_sheet_8
+  - first:
+      213: 5393457678618037927
+    second: enemy_molerat_sheet_9
+  - first:
+      213: -5623836638745329999
+    second: enemy_molerat_sheet_10
+  - first:
+      213: -5818271536747755771
+    second: enemy_molerat_sheet_11
+  - first:
+      213: -6308621415682046682
+    second: enemy_molerat_sheet_12
+  - first:
+      213: -1887900093974989447
+    second: enemy_molerat_sheet_13
+  - first:
+      213: -9039680302382703986
+    second: enemy_molerat_sheet_14
+  - first:
+      213: -3757861173565029809
+    second: enemy_molerat_sheet_15
+  - first:
+      213: 7818117987624646856
+    second: enemy_molerat_sheet_16
+  - first:
+      213: 8820580681910109954
+    second: enemy_molerat_sheet_17
+  - first:
+      213: 2377288249290078790
+    second: enemy_molerat_sheet_18
+  - first:
+      213: 8113681791636878723
+    second: enemy_molerat_sheet_19
+  - first:
+      213: 8807006430992494901
+    second: enemy_molerat_sheet_20
+  - first:
+      213: 8855749532048961068
+    second: enemy_molerat_sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 820
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fdf12fb1349fd380800000000000000
+      internalID: -8944267393553531406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 823
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d875908028d3c820800000000000000
+      internalID: 2937429016083527896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 820
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e7b3243a246ae10800000000000000
+      internalID: 2208525936230104728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 818
+        width: 198
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0245390851373f0800000000000000
+      internalID: -904355458199576401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 564
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d828b9bce35e140800000000000000
+      internalID: 4748270426340363552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 564
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36df7d432c8c17900800000000000000
+      internalID: 680545755145436515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 564
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28b7858c1fa86850800000000000000
+      internalID: 6370534209949775918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 564
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c2740e802d2c0c0800000000000000
+      internalID: -4556848937381188534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 564
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f918859a45adb0a0800000000000000
+      internalID: -6864148517287880201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 564
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae8125de2969da40800000000000000
+      internalID: 5393457678618037927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 308
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bef1c89f5e14f1b0800000000000000
+      internalID: -5623836638745329999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 308
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50742652dd8514fa0800000000000000
+      internalID: -5818271536747755771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 308
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62589d73f364378a0800000000000000
+      internalID: -6308621415682046682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 308
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 975b137fdd4dcc5e0800000000000000
+      internalID: -1887900093974989447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 308
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a1265c8aa9c8280800000000000000
+      internalID: -9039680302382703986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 308
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f428c623c2569dbc0800000000000000
+      internalID: -3757861173565029809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 52
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8757833e88f7c60800000000000000
+      internalID: 7818117987624646856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 42
+        width: 187
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207cce1956ff86a70800000000000000
+      internalID: 8820580681910109954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 37
+        width: 171
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a35ab3113ddf020800000000000000
+      internalID: 2377288249290078790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 38
+        width: 170
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3853213f996999070800000000000000
+      internalID: 8113681791636878723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 44
+        width: 158
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53173edffa5c83a70800000000000000
+      internalID: 8807006430992494901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_molerat_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 38
+        width: 143
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e2c959741f5ea70800000000000000
+      internalID: 8855749532048961068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      enemy_molerat_sheet_0: -8944267393553531406
+      enemy_molerat_sheet_1: 2937429016083527896
+      enemy_molerat_sheet_10: -5623836638745329999
+      enemy_molerat_sheet_11: -5818271536747755771
+      enemy_molerat_sheet_12: -6308621415682046682
+      enemy_molerat_sheet_13: -1887900093974989447
+      enemy_molerat_sheet_14: -9039680302382703986
+      enemy_molerat_sheet_15: -3757861173565029809
+      enemy_molerat_sheet_16: 7818117987624646856
+      enemy_molerat_sheet_17: 8820580681910109954
+      enemy_molerat_sheet_18: 2377288249290078790
+      enemy_molerat_sheet_19: 8113681791636878723
+      enemy_molerat_sheet_2: 2208525936230104728
+      enemy_molerat_sheet_20: 8807006430992494901
+      enemy_molerat_sheet_21: 8855749532048961068
+      enemy_molerat_sheet_3: -904355458199576401
+      enemy_molerat_sheet_4: 4748270426340363552
+      enemy_molerat_sheet_5: 680545755145436515
+      enemy_molerat_sheet_6: 6370534209949775918
+      enemy_molerat_sheet_7: -4556848937381188534
+      enemy_molerat_sheet_8: -6864148517287880201
+      enemy_molerat_sheet_9: 5393457678618037927
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: 426ad38bea939014092d427c7bd24585
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6982590416592289522
+    second: enemy_glowing_one_sheet_0
+  - first:
+      213: -4622804570362039838
+    second: enemy_glowing_one_sheet_1
+  - first:
+      213: -5018692174150901147
+    second: enemy_glowing_one_sheet_2
+  - first:
+      213: 4675029376371371532
+    second: enemy_glowing_one_sheet_3
+  - first:
+      213: 4991647467838526131
+    second: enemy_glowing_one_sheet_4
+  - first:
+      213: -5388433788780583238
+    second: enemy_glowing_one_sheet_5
+  - first:
+      213: 2516229747166813124
+    second: enemy_glowing_one_sheet_6
+  - first:
+      213: -3640123162519814299
+    second: enemy_glowing_one_sheet_7
+  - first:
+      213: -3433025476280899395
+    second: enemy_glowing_one_sheet_8
+  - first:
+      213: -1430837143171443032
+    second: enemy_glowing_one_sheet_9
+  - first:
+      213: 8551504627503717030
+    second: enemy_glowing_one_sheet_10
+  - first:
+      213: 7000328659423895705
+    second: enemy_glowing_one_sheet_11
+  - first:
+      213: 8413593007894783338
+    second: enemy_glowing_one_sheet_12
+  - first:
+      213: 3439187380347406442
+    second: enemy_glowing_one_sheet_13
+  - first:
+      213: -6204759695888940586
+    second: enemy_glowing_one_sheet_14
+  - first:
+      213: 1241097847130552519
+    second: enemy_glowing_one_sheet_15
+  - first:
+      213: -3516547558445821149
+    second: enemy_glowing_one_sheet_16
+  - first:
+      213: 8378588279610183989
+    second: enemy_glowing_one_sheet_17
+  - first:
+      213: 6443537191949025568
+    second: enemy_glowing_one_sheet_18
+  - first:
+      213: 17006106802950962
+    second: enemy_glowing_one_sheet_19
+  - first:
+      213: -1535185172925349807
+    second: enemy_glowing_one_sheet_20
+  - first:
+      213: -8291435139868141972
+    second: enemy_glowing_one_sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 795
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2feb7011df427e060800000000000000
+      internalID: 6982590416592289522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 798
+        width: 131
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1b4856cbf78dfb0800000000000000
+      internalID: -4622804570362039838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 795
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562e3bace060a5ab0800000000000000
+      internalID: -5018692174150901147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 793
+        width: 131
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ea12dc27a01e040800000000000000
+      internalID: 4675029376371371532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 539
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b25e74dce4e54540800000000000000
+      internalID: 4991647467838526131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 538
+        width: 136
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab6650ca4007835b0800000000000000
+      internalID: -5388433788780583238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 538
+        width: 136
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb162d9f917be220800000000000000
+      internalID: 2516229747166813124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 539
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fb557154fab7dc0800000000000000
+      internalID: -3640123162519814299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 538
+        width: 136
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db8296da4817b50d0800000000000000
+      internalID: -3433025476280899395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 538
+        width: 136
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6d4ddf235a42ce0800000000000000
+      internalID: -1430837143171443032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aad771a62c0da670800000000000000
+      internalID: 8551504627503717030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990a2ff83d9262160800000000000000
+      internalID: 7000328659423895705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a656748734613c470800000000000000
+      internalID: 8413593007894783338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a680d9963b27abf20800000000000000
+      internalID: 3439187380347406442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d101e94ee344e9a0800000000000000
+      internalID: -6204759695888940586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8f7b59ae3493110800000000000000
+      internalID: 1241097847130552519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 27
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323d11780a6b23fc0800000000000000
+      internalID: -3516547558445821149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 23
+        width: 143
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5319a6d06a9b64470800000000000000
+      internalID: 8378588279610183989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 26
+        width: 151
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021c32fcfea0c6950800000000000000
+      internalID: 6443537191949025568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 36
+        width: 181
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233900bc6fa6c3000800000000000000
+      internalID: 17006106802950962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 52
+        width: 203
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150865f083de1bae0800000000000000
+      internalID: -1535185172925349807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_glowing_one_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 73
+        width: 213
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66d7f19ba7eeec80800000000000000
+      internalID: -8291435139868141972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      enemy_glowing_one_sheet_0: 6982590416592289522
+      enemy_glowing_one_sheet_1: -4622804570362039838
+      enemy_glowing_one_sheet_10: 8551504627503717030
+      enemy_glowing_one_sheet_11: 7000328659423895705
+      enemy_glowing_one_sheet_12: 8413593007894783338
+      enemy_glowing_one_sheet_13: 3439187380347406442
+      enemy_glowing_one_sheet_14: -6204759695888940586
+      enemy_glowing_one_sheet_15: 1241097847130552519
+      enemy_glowing_one_sheet_16: -3516547558445821149
+      enemy_glowing_one_sheet_17: 8378588279610183989
+      enemy_glowing_one_sheet_18: 6443537191949025568
+      enemy_glowing_one_sheet_19: 17006106802950962
+      enemy_glowing_one_sheet_2: -5018692174150901147
+      enemy_glowing_one_sheet_20: -1535185172925349807
+      enemy_glowing_one_sheet_21: -8291435139868141972
+      enemy_glowing_one_sheet_3: 4675029376371371532
+      enemy_glowing_one_sheet_4: 4991647467838526131
+      enemy_glowing_one_sheet_5: -5388433788780583238
+      enemy_glowing_one_sheet_6: 2516229747166813124
+      enemy_glowing_one_sheet_7: -3640123162519814299
+      enemy_glowing_one_sheet_8: -3433025476280899395
+      enemy_glowing_one_sheet_9: -1430837143171443032
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

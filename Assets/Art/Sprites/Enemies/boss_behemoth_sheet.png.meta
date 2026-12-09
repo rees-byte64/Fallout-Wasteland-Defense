@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: 8561ee2092662b845b564a52cf5eafc5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7061323401249091835
+    second: boss_behemoth_sheet_0
+  - first:
+      213: -6135242902032308073
+    second: boss_behemoth_sheet_1
+  - first:
+      213: -3315077772594660537
+    second: boss_behemoth_sheet_2
+  - first:
+      213: 2796425304138546772
+    second: boss_behemoth_sheet_3
+  - first:
+      213: -6088411238617927236
+    second: boss_behemoth_sheet_4
+  - first:
+      213: 1650295116762643136
+    second: boss_behemoth_sheet_5
+  - first:
+      213: 2952905743529095547
+    second: boss_behemoth_sheet_6
+  - first:
+      213: -2088006365883969568
+    second: boss_behemoth_sheet_7
+  - first:
+      213: 4384398338881878117
+    second: boss_behemoth_sheet_8
+  - first:
+      213: -9077943237551373781
+    second: boss_behemoth_sheet_9
+  - first:
+      213: 4814877069952696191
+    second: boss_behemoth_sheet_10
+  - first:
+      213: 1474032144386262067
+    second: boss_behemoth_sheet_11
+  - first:
+      213: -2974014420461288814
+    second: boss_behemoth_sheet_12
+  - first:
+      213: -4907909814734791102
+    second: boss_behemoth_sheet_13
+  - first:
+      213: 4346290490845725564
+    second: boss_behemoth_sheet_14
+  - first:
+      213: 3626757447693454168
+    second: boss_behemoth_sheet_15
+  - first:
+      213: -7849042307948957994
+    second: boss_behemoth_sheet_16
+  - first:
+      213: -4764556482323659253
+    second: boss_behemoth_sheet_17
+  - first:
+      213: -8833052205689450943
+    second: boss_behemoth_sheet_18
+  - first:
+      213: 4549771703231084244
+    second: boss_behemoth_sheet_19
+  - first:
+      213: -7167459880710478079
+    second: boss_behemoth_sheet_20
+  - first:
+      213: 1302840803354527924
+    second: boss_behemoth_sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1593
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0fa9f883cdef160800000000000000
+      internalID: 7061323401249091835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 1598
+        width: 260
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798a0a5261d3bdaa0800000000000000
+      internalID: -6135242902032308073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 1593
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74bb3b1745a7ef1d0800000000000000
+      internalID: -3315077772594660537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 1587
+        width: 260
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e771e7ff5eec620800000000000000
+      internalID: 2796425304138546772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1081
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb1beab7c3e918ba0800000000000000
+      internalID: -6088411238617927236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 1079
+        width: 270
+        height: 400
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0caf2314aa607e610800000000000000
+      internalID: 1650295116762643136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 1079
+        width: 270
+        height: 400
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71334ae024daf820800000000000000
+      internalID: 2952905743529095547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 1081
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef4bb0e549e503e0800000000000000
+      internalID: -2088006365883969568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 2229
+        y: 1079
+        width: 270
+        height: 400
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 568fdd64f0388dc30800000000000000
+      internalID: 4384398338881878117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 2741
+        y: 1079
+        width: 270
+        height: 400
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b224792f8baa40280800000000000000
+      internalID: -9077943237551373781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 569
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f34bf4f21e1d240800000000000000
+      internalID: 4814877069952696191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 569
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33486a1fc60d47410800000000000000
+      internalID: 1474032144386262067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 569
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292048f34ad2ab6d0800000000000000
+      internalID: -2974014420461288814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 569
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e5417d60a93ebb0800000000000000
+      internalID: -4907909814734791102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 569
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73848d7c20215c30800000000000000
+      internalID: 4346290490845725564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 2751
+        y: 569
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b454ceea4d45230800000000000000
+      internalID: 3626757447693454168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 57
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dea0bf5b99921390800000000000000
+      internalID: -7849042307948957994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 48
+        width: 281
+        height: 407
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0640de7f15e0edb0800000000000000
+      internalID: -4764556482323659253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 54
+        width: 297
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e466581d1ba6580800000000000000
+      internalID: -8833052205689450943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 74
+        width: 357
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d676342249042f30800000000000000
+      internalID: 4549771703231084244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 2114
+        y: 106
+        width: 402
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107636c9631188c90800000000000000
+      internalID: -7167459880710478079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_behemoth_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 2610
+        y: 148
+        width: 421
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8c4d2dece941210800000000000000
+      internalID: 1302840803354527924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      boss_behemoth_sheet_0: 7061323401249091835
+      boss_behemoth_sheet_1: -6135242902032308073
+      boss_behemoth_sheet_10: 4814877069952696191
+      boss_behemoth_sheet_11: 1474032144386262067
+      boss_behemoth_sheet_12: -2974014420461288814
+      boss_behemoth_sheet_13: -4907909814734791102
+      boss_behemoth_sheet_14: 4346290490845725564
+      boss_behemoth_sheet_15: 3626757447693454168
+      boss_behemoth_sheet_16: -7849042307948957994
+      boss_behemoth_sheet_17: -4764556482323659253
+      boss_behemoth_sheet_18: -8833052205689450943
+      boss_behemoth_sheet_19: 4549771703231084244
+      boss_behemoth_sheet_2: -3315077772594660537
+      boss_behemoth_sheet_20: -7167459880710478079
+      boss_behemoth_sheet_21: 1302840803354527924
+      boss_behemoth_sheet_3: 2796425304138546772
+      boss_behemoth_sheet_4: -6088411238617927236
+      boss_behemoth_sheet_5: 1650295116762643136
+      boss_behemoth_sheet_6: 2952905743529095547
+      boss_behemoth_sheet_7: -2088006365883969568
+      boss_behemoth_sheet_8: 4384398338881878117
+      boss_behemoth_sheet_9: -9077943237551373781
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

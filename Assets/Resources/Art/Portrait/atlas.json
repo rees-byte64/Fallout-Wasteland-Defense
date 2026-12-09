@@ -1,0 +1,95 @@
+{
+  "sprites": [
+    {
+      "id": "tower_guard_post",
+      "x": 10,
+      "y": 10,
+      "width": 216,
+      "height": 235
+    },
+    {
+      "id": "tower_ballistic",
+      "x": 266,
+      "y": 10,
+      "width": 205,
+      "height": 235
+    },
+    {
+      "id": "tower_energy",
+      "x": 522,
+      "y": 10,
+      "width": 150,
+      "height": 235
+    },
+    {
+      "id": "build_pad",
+      "x": 778,
+      "y": 10,
+      "width": 235,
+      "height": 176
+    },
+    {
+      "id": "enemy_raider",
+      "x": 10,
+      "y": 266,
+      "width": 145,
+      "height": 235
+    },
+    {
+      "id": "enemy_ghoul",
+      "x": 266,
+      "y": 266,
+      "width": 180,
+      "height": 235
+    },
+    {
+      "id": "enemy_super_mutant",
+      "x": 522,
+      "y": 266,
+      "width": 183,
+      "height": 235
+    },
+    {
+      "id": "enemy_mirelurk",
+      "x": 778,
+      "y": 266,
+      "width": 235,
+      "height": 170
+    },
+    {
+      "id": "enemy_super_mutant_brute",
+      "x": 10,
+      "y": 522,
+      "width": 210,
+      "height": 235
+    },
+    {
+      "id": "sentry",
+      "x": 266,
+      "y": 522,
+      "width": 181,
+      "height": 235
+    },
+    {
+      "id": "tower_guard_post_t2",
+      "x": 522,
+      "y": 522,
+      "width": 235,
+      "height": 221
+    },
+    {
+      "id": "tower_ballistic_t2",
+      "x": 778,
+      "y": 522,
+      "width": 166,
+      "height": 235
+    },
+    {
+      "id": "tower_energy_t2",
+      "x": 10,
+      "y": 778,
+      "width": 172,
+      "height": 235
+    }
+  ]
+}

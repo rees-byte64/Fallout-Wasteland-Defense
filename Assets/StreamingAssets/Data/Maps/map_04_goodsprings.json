@@ -1,0 +1,472 @@
+{
+  "id": "map_04_goodsprings",
+  "name": "Goodsprings",
+  "assetId": "map_04_goodsprings",
+  "region": "Mojave Wasteland",
+  "briefing": "Watch the ranch road. Fast packs and a Demolisher race for the town well.",
+  "startingCaps": 330,
+  "lives": 20,
+  "cropTop": 0.015,
+  "cropBottom": 0.048,
+  "waves": [
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_molerat",
+          "count": 6,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_raider",
+          "count": 5,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_molerat",
+          "count": 3,
+          "lane": 1
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_raider",
+          "count": 6,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_molerat",
+          "count": 7,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_raider",
+          "count": 3,
+          "lane": 1
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_molerat",
+          "count": 7,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_raider",
+          "count": 7,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_molerat",
+          "count": 5,
+          "lane": 1
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_raider",
+          "count": 7,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_ghoul",
+          "count": 8,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_molerat",
+          "count": 7,
+          "lane": 1
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_raider",
+          "count": 8,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_molerat",
+          "count": 9,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 3,
+          "lane": 0
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_molerat",
+          "count": 11,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_raider",
+          "count": 8,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 4,
+          "lane": 1
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 4,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_molerat",
+          "count": 12,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_raider",
+          "count": 8,
+          "lane": 0
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_raider",
+          "count": 8,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_molerat",
+          "count": 10,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 5,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_raider",
+          "count": 4,
+          "lane": 0
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_molerat",
+          "count": 11,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_molerat",
+          "count": 11,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 5,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_raider",
+          "count": 5,
+          "lane": 1
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_raider",
+          "count": 8,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_molerat",
+          "count": 8,
+          "lane": 1
+        },
+        {
+          "enemyId": "boss_powder_ganger_demolisher",
+          "count": 1,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 5,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_molerat",
+          "count": 6,
+          "lane": 1
+        }
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "name": "Main street",
+      "length": 14.0,
+      "points": [
+        {
+          "x": 0.182,
+          "y": 0.022
+        },
+        {
+          "x": 0.218,
+          "y": 0.064
+        },
+        {
+          "x": 0.208,
+          "y": 0.105
+        },
+        {
+          "x": 0.183,
+          "y": 0.145
+        },
+        {
+          "x": 0.171,
+          "y": 0.188
+        },
+        {
+          "x": 0.185,
+          "y": 0.229
+        },
+        {
+          "x": 0.244,
+          "y": 0.272
+        },
+        {
+          "x": 0.341,
+          "y": 0.318
+        },
+        {
+          "x": 0.422,
+          "y": 0.369
+        },
+        {
+          "x": 0.454,
+          "y": 0.419
+        },
+        {
+          "x": 0.471,
+          "y": 0.456
+        },
+        {
+          "x": 0.516,
+          "y": 0.51
+        },
+        {
+          "x": 0.547,
+          "y": 0.559
+        },
+        {
+          "x": 0.566,
+          "y": 0.617
+        },
+        {
+          "x": 0.548,
+          "y": 0.671
+        },
+        {
+          "x": 0.544,
+          "y": 0.724
+        },
+        {
+          "x": 0.568,
+          "y": 0.775
+        },
+        {
+          "x": 0.607,
+          "y": 0.828
+        },
+        {
+          "x": 0.625,
+          "y": 0.853
+        }
+      ]
+    },
+    {
+      "name": "Ranch road",
+      "length": 14.0,
+      "points": [
+        {
+          "x": 0.885,
+          "y": 0.084
+        },
+        {
+          "x": 0.835,
+          "y": 0.11
+        },
+        {
+          "x": 0.821,
+          "y": 0.139
+        },
+        {
+          "x": 0.807,
+          "y": 0.179
+        },
+        {
+          "x": 0.81,
+          "y": 0.224
+        },
+        {
+          "x": 0.779,
+          "y": 0.262
+        },
+        {
+          "x": 0.722,
+          "y": 0.305
+        },
+        {
+          "x": 0.684,
+          "y": 0.345
+        },
+        {
+          "x": 0.617,
+          "y": 0.385
+        },
+        {
+          "x": 0.528,
+          "y": 0.422
+        },
+        {
+          "x": 0.471,
+          "y": 0.456
+        },
+        {
+          "x": 0.516,
+          "y": 0.51
+        },
+        {
+          "x": 0.547,
+          "y": 0.559
+        },
+        {
+          "x": 0.566,
+          "y": 0.617
+        },
+        {
+          "x": 0.548,
+          "y": 0.671
+        },
+        {
+          "x": 0.544,
+          "y": 0.724
+        },
+        {
+          "x": 0.568,
+          "y": 0.775
+        },
+        {
+          "x": 0.607,
+          "y": 0.828
+        },
+        {
+          "x": 0.625,
+          "y": 0.853
+        }
+      ]
+    }
+  ],
+  "foundations": [
+    {
+      "point": {
+        "x": 0.34,
+        "y": 0.143
+      },
+      "coverage": [
+        2.2,
+        -1
+      ]
+    },
+    {
+      "point": {
+        "x": 0.665,
+        "y": 0.163
+      },
+      "coverage": [
+        -1,
+        2.55
+      ]
+    },
+    {
+      "point": {
+        "x": 0.462,
+        "y": 0.289
+      },
+      "coverage": [
+        4.8,
+        -1
+      ]
+    },
+    {
+      "point": {
+        "x": 0.864,
+        "y": 0.401
+      },
+      "coverage": [
+        -1,
+        6.1
+      ]
+    },
+    {
+      "point": {
+        "x": 0.282,
+        "y": 0.545
+      },
+      "coverage": [
+        8.6,
+        8.6
+      ]
+    },
+    {
+      "point": {
+        "x": 0.749,
+        "y": 0.535
+      },
+      "coverage": [
+        8.6,
+        8.6
+      ]
+    },
+    {
+      "point": {
+        "x": 0.356,
+        "y": 0.721
+      },
+      "coverage": [
+        11.8,
+        11.8
+      ]
+    },
+    {
+      "point": {
+        "x": 0.699,
+        "y": 0.711
+      },
+      "coverage": [
+        11.8,
+        11.8
+      ]
+    }
+  ],
+  "shortName": "Goodsprings"
+}

@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: 9e9a01cbc5fedce42b6f6b5f8f7ff4bc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3347972156378138113
+    second: hero_ede_sheet_0
+  - first:
+      213: 2549626541041892298
+    second: hero_ede_sheet_1
+  - first:
+      213: 2567923535549377294
+    second: hero_ede_sheet_2
+  - first:
+      213: 1476934226353886284
+    second: hero_ede_sheet_3
+  - first:
+      213: -7678208834648002178
+    second: hero_ede_sheet_4
+  - first:
+      213: 4464755941491911360
+    second: hero_ede_sheet_5
+  - first:
+      213: -8881354132919708450
+    second: hero_ede_sheet_6
+  - first:
+      213: 2718926775003054437
+    second: hero_ede_sheet_7
+  - first:
+      213: -8075427695226912407
+    second: hero_ede_sheet_8
+  - first:
+      213: 2463451443973871524
+    second: hero_ede_sheet_9
+  - first:
+      213: -176522283023806030
+    second: hero_ede_sheet_10
+  - first:
+      213: -5375886634560906803
+    second: hero_ede_sheet_11
+  - first:
+      213: 8607893650422947122
+    second: hero_ede_sheet_12
+  - first:
+      213: 5104183402182960792
+    second: hero_ede_sheet_13
+  - first:
+      213: 8442598274619441832
+    second: hero_ede_sheet_14
+  - first:
+      213: -4022591029776946990
+    second: hero_ede_sheet_15
+  - first:
+      213: -7609515231346230356
+    second: hero_ede_sheet_16
+  - first:
+      213: -5894412713097830942
+    second: hero_ede_sheet_17
+  - first:
+      213: 5061829954449969685
+    second: hero_ede_sheet_18
+  - first:
+      213: 1937272505993132251
+    second: hero_ede_sheet_19
+  - first:
+      213: -7483518856545896274
+    second: hero_ede_sheet_20
+  - first:
+      213: 5384733677581974738
+    second: hero_ede_sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hero_ede_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 861
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10641da10f2667e20800000000000000
+      internalID: 3347972156378138113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 863
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbb5b0a4d7126320800000000000000
+      internalID: 2549626541041892298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 861
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b29c2a9d813a320800000000000000
+      internalID: 2567923535549377294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 858
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44907e8adf1f7410800000000000000
+      internalID: 1476934226353886284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 605
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e713a8beeb5817590800000000000000
+      internalID: -7678208834648002178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 605
+        width: 111
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0caa07d9fdff5fd30800000000000000
+      internalID: 4464755941491911360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 605
+        width: 111
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed49fd6b8771fb480800000000000000
+      internalID: -8881354132919708450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 605
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5610b521f719bb520800000000000000
+      internalID: 2718926775003054437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 605
+        width: 111
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96106a0fb415eef80800000000000000
+      internalID: -8075427695226912407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 605
+        width: 111
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a75c7f4900ff2220800000000000000
+      internalID: 2463451443973871524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 349
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1dc693beddc8df0800000000000000
+      internalID: -176522283023806030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 349
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc91a3aa6930565b0800000000000000
+      internalID: -5375886634560906803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 349
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ddcc12ba1657770800000000000000
+      internalID: 8607893650422947122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 349
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8966f8bd2c3b5d640800000000000000
+      internalID: 5104183402182960792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 349
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2840466622a2570800000000000000
+      internalID: 8442598274619441832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 349
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d8e87165c2ec28c0800000000000000
+      internalID: -4022591029776946990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 93
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cabfeaac632956690800000000000000
+      internalID: -7609515231346230356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 91
+        width: 107
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2edd14c0ed6d23ea0800000000000000
+      internalID: -5894412713097830942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 89
+        width: 110
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5121c6c568b3f3640800000000000000
+      internalID: 5061829954449969685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 85
+        width: 111
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8f9d0841392ea10800000000000000
+      internalID: 1937272505993132251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 83
+        width: 109
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8f4a5df33352890800000000000000
+      internalID: -7483518856545896274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_ede_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 82
+        width: 103
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc3b5e00ca6aba40800000000000000
+      internalID: 5384733677581974738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hero_ede_sheet_0: 3347972156378138113
+      hero_ede_sheet_1: 2549626541041892298
+      hero_ede_sheet_10: -176522283023806030
+      hero_ede_sheet_11: -5375886634560906803
+      hero_ede_sheet_12: 8607893650422947122
+      hero_ede_sheet_13: 5104183402182960792
+      hero_ede_sheet_14: 8442598274619441832
+      hero_ede_sheet_15: -4022591029776946990
+      hero_ede_sheet_16: -7609515231346230356
+      hero_ede_sheet_17: -5894412713097830942
+      hero_ede_sheet_18: 5061829954449969685
+      hero_ede_sheet_19: 1937272505993132251
+      hero_ede_sheet_2: 2567923535549377294
+      hero_ede_sheet_20: -7483518856545896274
+      hero_ede_sheet_21: 5384733677581974738
+      hero_ede_sheet_3: 1476934226353886284
+      hero_ede_sheet_4: -7678208834648002178
+      hero_ede_sheet_5: 4464755941491911360
+      hero_ede_sheet_6: -8881354132919708450
+      hero_ede_sheet_7: 2718926775003054437
+      hero_ede_sheet_8: -8075427695226912407
+      hero_ede_sheet_9: 2463451443973871524
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

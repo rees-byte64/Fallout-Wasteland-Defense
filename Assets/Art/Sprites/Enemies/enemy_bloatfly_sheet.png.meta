@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: d3fb7dde146594e4d8112a51c7e50693
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 398107746871047403
+    second: enemy_bloatfly_sheet_0
+  - first:
+      213: -7276407311826108320
+    second: enemy_bloatfly_sheet_1
+  - first:
+      213: -4885995546223476235
+    second: enemy_bloatfly_sheet_2
+  - first:
+      213: -5264419782537062606
+    second: enemy_bloatfly_sheet_3
+  - first:
+      213: 1576344993265273616
+    second: enemy_bloatfly_sheet_4
+  - first:
+      213: 353618706470612072
+    second: enemy_bloatfly_sheet_5
+  - first:
+      213: -3196040331547649245
+    second: enemy_bloatfly_sheet_6
+  - first:
+      213: 1634357783368374888
+    second: enemy_bloatfly_sheet_7
+  - first:
+      213: -3014978707871445415
+    second: enemy_bloatfly_sheet_8
+  - first:
+      213: 5563100537302348276
+    second: enemy_bloatfly_sheet_9
+  - first:
+      213: -4696902415073206232
+    second: enemy_bloatfly_sheet_10
+  - first:
+      213: 4364388569923723631
+    second: enemy_bloatfly_sheet_11
+  - first:
+      213: 1227673395361390112
+    second: enemy_bloatfly_sheet_12
+  - first:
+      213: -8845476013152828239
+    second: enemy_bloatfly_sheet_13
+  - first:
+      213: 8383538585897380244
+    second: enemy_bloatfly_sheet_14
+  - first:
+      213: 237098914015422915
+    second: enemy_bloatfly_sheet_15
+  - first:
+      213: 8741137237079780167
+    second: enemy_bloatfly_sheet_16
+  - first:
+      213: -4736984803228424180
+    second: enemy_bloatfly_sheet_17
+  - first:
+      213: -5812387699529653027
+    second: enemy_bloatfly_sheet_18
+  - first:
+      213: 5501720636600901038
+    second: enemy_bloatfly_sheet_19
+  - first:
+      213: 5488163218314371071
+    second: enemy_bloatfly_sheet_20
+  - first:
+      213: -1032134897828058348
+    second: enemy_bloatfly_sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 861
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be47492f2ec568500800000000000000
+      internalID: 398107746871047403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 863
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060cc891a12050b90800000000000000
+      internalID: -7276407311826108320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 861
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f1853510f4713cb0800000000000000
+      internalID: -4885995546223476235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 858
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 237d651991601f6b0800000000000000
+      internalID: -5264419782537062606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 605
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01bca076b6d40e510800000000000000
+      internalID: 1576344993265273616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 605
+        width: 111
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c2d19075e48e400800000000000000
+      internalID: 353618706470612072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 605
+        width: 111
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32bd746704265a3d0800000000000000
+      internalID: -3196040331547649245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 605
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a1199aeb76ea610800000000000000
+      internalID: 1634357783368374888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 605
+        width: 111
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ec4f7d6d4a826d0800000000000000
+      internalID: -3014978707871445415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 605
+        width: 111
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1f0bfc67a143d40800000000000000
+      internalID: 5563100537302348276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 349
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82023e4832041deb0800000000000000
+      internalID: -4696902415073206232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 349
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f612414e74c619c30800000000000000
+      internalID: 4364388569923723631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 349
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e96b6d272990110800000000000000
+      internalID: 1227673395361390112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 349
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b489ce6e6e8e3580800000000000000
+      internalID: -8845476013152828239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 349
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499a13d0def485470800000000000000
+      internalID: 8383538585897380244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 349
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c92582c4385a4300800000000000000
+      internalID: 237098914015422915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 93
+        width: 111
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b641d2102ce4970800000000000000
+      internalID: 8741137237079780167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 91
+        width: 107
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0865294b69d24eb0800000000000000
+      internalID: -4736984803228424180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 89
+        width: 110
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd46fa0ce20465fa0800000000000000
+      internalID: -5812387699529653027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 85
+        width: 111
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead580605c90a5c40800000000000000
+      internalID: 5501720636600901038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 83
+        width: 109
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff1ef89e5fd92c40800000000000000
+      internalID: 5488163218314371071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_bloatfly_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 82
+        width: 103
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41baca667ce1da1f0800000000000000
+      internalID: -1032134897828058348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      enemy_bloatfly_sheet_0: 398107746871047403
+      enemy_bloatfly_sheet_1: -7276407311826108320
+      enemy_bloatfly_sheet_10: -4696902415073206232
+      enemy_bloatfly_sheet_11: 4364388569923723631
+      enemy_bloatfly_sheet_12: 1227673395361390112
+      enemy_bloatfly_sheet_13: -8845476013152828239
+      enemy_bloatfly_sheet_14: 8383538585897380244
+      enemy_bloatfly_sheet_15: 237098914015422915
+      enemy_bloatfly_sheet_16: 8741137237079780167
+      enemy_bloatfly_sheet_17: -4736984803228424180
+      enemy_bloatfly_sheet_18: -5812387699529653027
+      enemy_bloatfly_sheet_19: 5501720636600901038
+      enemy_bloatfly_sheet_2: -4885995546223476235
+      enemy_bloatfly_sheet_20: 5488163218314371071
+      enemy_bloatfly_sheet_21: -1032134897828058348
+      enemy_bloatfly_sheet_3: -5264419782537062606
+      enemy_bloatfly_sheet_4: 1576344993265273616
+      enemy_bloatfly_sheet_5: 353618706470612072
+      enemy_bloatfly_sheet_6: -3196040331547649245
+      enemy_bloatfly_sheet_7: 1634357783368374888
+      enemy_bloatfly_sheet_8: -3014978707871445415
+      enemy_bloatfly_sheet_9: 5563100537302348276
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
