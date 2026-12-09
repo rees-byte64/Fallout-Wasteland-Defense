@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: c3162c2f6e8525243ac274ee0f8399af
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7671072585900004656
+    second: tower_robco_sheet_0
+  - first:
+      213: 3584923675876974983
+    second: tower_robco_sheet_1
+  - first:
+      213: 8642194690109053907
+    second: tower_robco_sheet_2
+  - first:
+      213: -6250754813142226556
+    second: tower_robco_sheet_3
+  - first:
+      213: 5687539971426661271
+    second: tower_robco_sheet_4
+  - first:
+      213: 7192830348902110839
+    second: tower_robco_sheet_5
+  - first:
+      213: -4159668781852888390
+    second: tower_robco_sheet_6
+  - first:
+      213: -3020105400342143674
+    second: tower_robco_sheet_7
+  - first:
+      213: 465630476857753080
+    second: tower_robco_sheet_8
+  - first:
+      213: 9056467448193229794
+    second: tower_robco_sheet_9
+  - first:
+      213: 7547414599824136195
+    second: tower_robco_sheet_10
+  - first:
+      213: -4662930889027488183
+    second: tower_robco_sheet_11
+  - first:
+      213: 1315663829927362483
+    second: tower_robco_sheet_12
+  - first:
+      213: 4666301242983154818
+    second: tower_robco_sheet_13
+  - first:
+      213: 856114936758434976
+    second: tower_robco_sheet_14
+  - first:
+      213: -7099898342577534240
+    second: tower_robco_sheet_15
+  - first:
+      213: 3178493759209935127
+    second: tower_robco_sheet_16
+  - first:
+      213: -6669728792855651467
+    second: tower_robco_sheet_17
+  - first:
+      213: 636527528577842913
+    second: tower_robco_sheet_18
+  - first:
+      213: -226428443634653233
+    second: tower_robco_sheet_19
+  - first:
+      213: 4737423152302432701
+    second: tower_robco_sheet_20
+  - first:
+      213: -2773170389924803899
+    second: tower_robco_sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tower_robco_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 828
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da613f4020ea8590800000000000000
+      internalID: -7671072585900004656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 831
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 781e887e61530c130800000000000000
+      internalID: 3584923675876974983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 828
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db97b7484e3fe770800000000000000
+      internalID: 8642194690109053907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 826
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48928988d9bd049a0800000000000000
+      internalID: -6250754813142226556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 572
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793b8ba58733eee40800000000000000
+      internalID: 5687539971426661271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77695f3d71112d360800000000000000
+      internalID: 7192830348902110839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab270622843e546c0800000000000000
+      internalID: -4159668781852888390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 572
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d1e5cb32e6616d0800000000000000
+      internalID: -3020105400342143674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fdb3b1a370467600800000000000000
+      internalID: 465630476857753080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3227139290fad70800000000000000
+      internalID: 9056467448193229794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 316
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3085d13379dcdb860800000000000000
+      internalID: 7547414599824136195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 316
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946f15bcf01f94fb0800000000000000
+      internalID: -4662930889027488183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 316
+        width: 159
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf76aa584d224210800000000000000
+      internalID: 1315663829927362483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 316
+        width: 159
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28489f2e14802c040800000000000000
+      internalID: 4666301242983154818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 316
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac7464cff781eb00800000000000000
+      internalID: 856114936758434976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 316
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea08450318187d90800000000000000
+      internalID: -7099898342577534240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 60
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711118ecb374c1c20800000000000000
+      internalID: 3178493759209935127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 62
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57bd4a9200d5073a0800000000000000
+      internalID: -6669728792855651467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 64
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eeb3ae2a6665d800800000000000000
+      internalID: 636527528577842913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 65
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7ac1ab7809bdcf0800000000000000
+      internalID: -226428443634653233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 67
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1a2bfc145beb140800000000000000
+      internalID: 4737423152302432701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 69
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca86e62938b389d0800000000000000
+      internalID: -2773170389924803899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tower_robco_sheet_0: -7671072585900004656
+      tower_robco_sheet_1: 3584923675876974983
+      tower_robco_sheet_10: 7547414599824136195
+      tower_robco_sheet_11: -4662930889027488183
+      tower_robco_sheet_12: 1315663829927362483
+      tower_robco_sheet_13: 4666301242983154818
+      tower_robco_sheet_14: 856114936758434976
+      tower_robco_sheet_15: -7099898342577534240
+      tower_robco_sheet_16: 3178493759209935127
+      tower_robco_sheet_17: -6669728792855651467
+      tower_robco_sheet_18: 636527528577842913
+      tower_robco_sheet_19: -226428443634653233
+      tower_robco_sheet_2: 8642194690109053907
+      tower_robco_sheet_20: 4737423152302432701
+      tower_robco_sheet_21: -2773170389924803899
+      tower_robco_sheet_3: -6250754813142226556
+      tower_robco_sheet_4: 5687539971426661271
+      tower_robco_sheet_5: 7192830348902110839
+      tower_robco_sheet_6: -4159668781852888390
+      tower_robco_sheet_7: -3020105400342143674
+      tower_robco_sheet_8: 465630476857753080
+      tower_robco_sheet_9: 9056467448193229794
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

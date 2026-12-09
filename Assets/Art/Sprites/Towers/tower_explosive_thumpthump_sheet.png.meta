@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: 619b664aa55c3d547a465417366ea31a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8461221809077744149
+    second: tower_explosive_thumpthump_sheet_0
+  - first:
+      213: 4391895576199536590
+    second: tower_explosive_thumpthump_sheet_1
+  - first:
+      213: -6798779292587558842
+    second: tower_explosive_thumpthump_sheet_2
+  - first:
+      213: -384489009644692601
+    second: tower_explosive_thumpthump_sheet_3
+  - first:
+      213: -3347701057274954079
+    second: tower_explosive_thumpthump_sheet_4
+  - first:
+      213: 188250926884983262
+    second: tower_explosive_thumpthump_sheet_5
+  - first:
+      213: 2208859123932732207
+    second: tower_explosive_thumpthump_sheet_6
+  - first:
+      213: -9176490603045182474
+    second: tower_explosive_thumpthump_sheet_7
+  - first:
+      213: 5271688432505777517
+    second: tower_explosive_thumpthump_sheet_8
+  - first:
+      213: 1574204954016290621
+    second: tower_explosive_thumpthump_sheet_9
+  - first:
+      213: -4479678113546075450
+    second: tower_explosive_thumpthump_sheet_10
+  - first:
+      213: 4126828231163238851
+    second: tower_explosive_thumpthump_sheet_11
+  - first:
+      213: 7404514562183964408
+    second: tower_explosive_thumpthump_sheet_12
+  - first:
+      213: 4048430067407262710
+    second: tower_explosive_thumpthump_sheet_13
+  - first:
+      213: -5025989479474688892
+    second: tower_explosive_thumpthump_sheet_14
+  - first:
+      213: -5562586430045985810
+    second: tower_explosive_thumpthump_sheet_15
+  - first:
+      213: -4303855487792819768
+    second: tower_explosive_thumpthump_sheet_16
+  - first:
+      213: 2977436769246685855
+    second: tower_explosive_thumpthump_sheet_17
+  - first:
+      213: -4278339487560487324
+    second: tower_explosive_thumpthump_sheet_18
+  - first:
+      213: 4539670392856050635
+    second: tower_explosive_thumpthump_sheet_19
+  - first:
+      213: 798981518357978229
+    second: tower_explosive_thumpthump_sheet_20
+  - first:
+      213: -7459994336864575725
+    second: tower_explosive_thumpthump_sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 828
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed02281893b39a80800000000000000
+      internalID: -8461221809077744149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 831
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf9bfdd1c523fc30800000000000000
+      internalID: 4391895576199536590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 828
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648790f3142e5a1a0800000000000000
+      internalID: -6798779292587558842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 826
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b161868450aaaf0800000000000000
+      internalID: -384489009644692601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 572
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae3de210a39a81d0800000000000000
+      internalID: -3347701057274954079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed11e99783dcc9200800000000000000
+      internalID: 188250926884983262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b14e09ba177ae10800000000000000
+      internalID: 2208859123932732207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 572
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f328c86a6e86a080800000000000000
+      internalID: -9176490603045182474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6dea02e2bcc82940800000000000000
+      internalID: 5271688432505777517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d371dcfa013b8d510800000000000000
+      internalID: 1574204954016290621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 316
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c28ef57d7cf4d1c0800000000000000
+      internalID: -4479678113546075450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 316
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9d98f4960754930800000000000000
+      internalID: 4126828231163238851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 316
+        width: 159
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6ae2573ce12c660800000000000000
+      internalID: 7404514562183964408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 316
+        width: 159
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f312d162b9ee2830800000000000000
+      internalID: 4048430067407262710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 316
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48c8f0f7239104ab0800000000000000
+      internalID: -5025989479474688892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 316
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee363bc1d19bdc2b0800000000000000
+      internalID: -5562586430045985810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 60
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c15e759c32a544c0800000000000000
+      internalID: -4303855487792819768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 62
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9aa22c67faf15920800000000000000
+      internalID: 2977436769246685855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 64
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e2e6757e840a4c0800000000000000
+      internalID: -4278339487560487324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 65
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcbfa8b8b26200f30800000000000000
+      internalID: 4539670392856050635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 67
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c54df257d861b00800000000000000
+      internalID: 798981518357978229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_explosive_thumpthump_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 69
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fd2c4eca6c87890800000000000000
+      internalID: -7459994336864575725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tower_explosive_thumpthump_sheet_0: -8461221809077744149
+      tower_explosive_thumpthump_sheet_1: 4391895576199536590
+      tower_explosive_thumpthump_sheet_10: -4479678113546075450
+      tower_explosive_thumpthump_sheet_11: 4126828231163238851
+      tower_explosive_thumpthump_sheet_12: 7404514562183964408
+      tower_explosive_thumpthump_sheet_13: 4048430067407262710
+      tower_explosive_thumpthump_sheet_14: -5025989479474688892
+      tower_explosive_thumpthump_sheet_15: -5562586430045985810
+      tower_explosive_thumpthump_sheet_16: -4303855487792819768
+      tower_explosive_thumpthump_sheet_17: 2977436769246685855
+      tower_explosive_thumpthump_sheet_18: -4278339487560487324
+      tower_explosive_thumpthump_sheet_19: 4539670392856050635
+      tower_explosive_thumpthump_sheet_2: -6798779292587558842
+      tower_explosive_thumpthump_sheet_20: 798981518357978229
+      tower_explosive_thumpthump_sheet_21: -7459994336864575725
+      tower_explosive_thumpthump_sheet_3: -384489009644692601
+      tower_explosive_thumpthump_sheet_4: -3347701057274954079
+      tower_explosive_thumpthump_sheet_5: 188250926884983262
+      tower_explosive_thumpthump_sheet_6: 2208859123932732207
+      tower_explosive_thumpthump_sheet_7: -9176490603045182474
+      tower_explosive_thumpthump_sheet_8: 5271688432505777517
+      tower_explosive_thumpthump_sheet_9: 1574204954016290621
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,32 @@
+{
+  "categories": [
+    {
+      "id": "S",
+      "name": "Strength"
+    },
+    {
+      "id": "P",
+      "name": "Perception"
+    },
+    {
+      "id": "E",
+      "name": "Endurance"
+    },
+    {
+      "id": "C",
+      "name": "Charisma"
+    },
+    {
+      "id": "I",
+      "name": "Intelligence"
+    },
+    {
+      "id": "A",
+      "name": "Agility"
+    },
+    {
+      "id": "L",
+      "name": "Luck"
+    }
+  ]
+}

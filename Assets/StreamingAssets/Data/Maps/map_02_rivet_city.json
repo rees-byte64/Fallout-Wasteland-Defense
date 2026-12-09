@@ -1,0 +1,446 @@
+{
+  "id": "map_02_rivet_city",
+  "name": "Rivet City Bridge",
+  "assetId": "map_02_rivet_city",
+  "region": "Capital Wasteland",
+  "briefing": "Cover both approaches. The bridge closes on waves 4 and 7.",
+  "startingCaps": 350,
+  "lives": 20,
+  "cropTop": 0.012,
+  "cropBottom": 0.048,
+  "waves": [
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_raider",
+          "count": 5,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 2,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_ghoul",
+          "count": 3,
+          "lane": 0
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_ghoul",
+          "count": 5,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 4,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_raider",
+          "count": 3,
+          "lane": 0
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_raider",
+          "count": 5,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 5,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 3,
+          "lane": 0
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 4,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_ghoul",
+          "count": 6,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 5,
+          "lane": 1
+        }
+      ],
+      "closedLane": "Bridge"
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 4,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 5,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_raider",
+          "count": 6,
+          "lane": 0
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 5,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_ghoul",
+          "count": 8,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 4,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 3,
+          "lane": 1
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 6,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_ghoul",
+          "count": 7,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 7,
+          "lane": 1
+        }
+      ],
+      "closedLane": "Bridge"
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 6,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 8,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_raider",
+          "count": 6,
+          "lane": 0
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 6,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 5,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 6,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 4,
+          "lane": 0
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 5,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 5,
+          "lane": 1
+        },
+        {
+          "enemyId": "boss_mirelurk_king",
+          "count": 1,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_ghoul",
+          "count": 8,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 3,
+          "lane": 1
+        }
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "name": "Bridge",
+      "length": 13.2,
+      "points": [
+        {
+          "x": 0.253,
+          "y": 0.026
+        },
+        {
+          "x": 0.287,
+          "y": 0.078
+        },
+        {
+          "x": 0.31,
+          "y": 0.139
+        },
+        {
+          "x": 0.339,
+          "y": 0.208
+        },
+        {
+          "x": 0.326,
+          "y": 0.259
+        },
+        {
+          "x": 0.307,
+          "y": 0.313
+        },
+        {
+          "x": 0.308,
+          "y": 0.365
+        },
+        {
+          "x": 0.332,
+          "y": 0.419
+        },
+        {
+          "x": 0.355,
+          "y": 0.474
+        },
+        {
+          "x": 0.375,
+          "y": 0.525
+        },
+        {
+          "x": 0.413,
+          "y": 0.569
+        },
+        {
+          "x": 0.46,
+          "y": 0.607
+        },
+        {
+          "x": 0.48,
+          "y": 0.635
+        },
+        {
+          "x": 0.483,
+          "y": 0.68
+        },
+        {
+          "x": 0.492,
+          "y": 0.724
+        },
+        {
+          "x": 0.494,
+          "y": 0.769
+        },
+        {
+          "x": 0.488,
+          "y": 0.811
+        },
+        {
+          "x": 0.482,
+          "y": 0.849
+        }
+      ]
+    },
+    {
+      "name": "Tidal ramp",
+      "length": 13.2,
+      "points": [
+        {
+          "x": 0.912,
+          "y": 0.025
+        },
+        {
+          "x": 0.837,
+          "y": 0.067
+        },
+        {
+          "x": 0.82,
+          "y": 0.116
+        },
+        {
+          "x": 0.781,
+          "y": 0.171
+        },
+        {
+          "x": 0.727,
+          "y": 0.225
+        },
+        {
+          "x": 0.701,
+          "y": 0.279
+        },
+        {
+          "x": 0.727,
+          "y": 0.338
+        },
+        {
+          "x": 0.775,
+          "y": 0.397
+        },
+        {
+          "x": 0.807,
+          "y": 0.452
+        },
+        {
+          "x": 0.792,
+          "y": 0.493
+        },
+        {
+          "x": 0.723,
+          "y": 0.535
+        },
+        {
+          "x": 0.575,
+          "y": 0.583
+        },
+        {
+          "x": 0.48,
+          "y": 0.635
+        },
+        {
+          "x": 0.483,
+          "y": 0.68
+        },
+        {
+          "x": 0.492,
+          "y": 0.724
+        },
+        {
+          "x": 0.494,
+          "y": 0.769
+        },
+        {
+          "x": 0.488,
+          "y": 0.811
+        },
+        {
+          "x": 0.482,
+          "y": 0.849
+        }
+      ]
+    }
+  ],
+  "foundations": [
+    {
+      "point": {
+        "x": 0.144,
+        "y": 0.147
+      },
+      "coverage": [
+        1.6,
+        -1
+      ]
+    },
+    {
+      "point": {
+        "x": 0.148,
+        "y": 0.407
+      },
+      "coverage": [
+        5.35,
+        -1
+      ]
+    },
+    {
+      "point": {
+        "x": 0.879,
+        "y": 0.209
+      },
+      "coverage": [
+        -1,
+        2.7
+      ]
+    },
+    {
+      "point": {
+        "x": 0.66,
+        "y": 0.435
+      },
+      "coverage": [
+        -1,
+        5.9
+      ]
+    },
+    {
+      "point": {
+        "x": 0.267,
+        "y": 0.648
+      },
+      "coverage": [
+        10.0,
+        10.0
+      ]
+    },
+    {
+      "point": {
+        "x": 0.292,
+        "y": 0.726
+      },
+      "coverage": [
+        11.1,
+        11.1
+      ]
+    }
+  ],
+  "shortName": "Rivet City"
+}

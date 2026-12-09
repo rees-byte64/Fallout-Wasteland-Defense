@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: 127b105303c5e874da5fcc288961a258
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5818244931318329002
+    second: tower_robco_securitron_sheet_0
+  - first:
+      213: 8441929800098835620
+    second: tower_robco_securitron_sheet_1
+  - first:
+      213: -3651658473830206823
+    second: tower_robco_securitron_sheet_2
+  - first:
+      213: 5397879776654217513
+    second: tower_robco_securitron_sheet_3
+  - first:
+      213: -586081991107905680
+    second: tower_robco_securitron_sheet_4
+  - first:
+      213: -3088180237154758751
+    second: tower_robco_securitron_sheet_5
+  - first:
+      213: -4106715537401220144
+    second: tower_robco_securitron_sheet_6
+  - first:
+      213: -9005503194937422055
+    second: tower_robco_securitron_sheet_7
+  - first:
+      213: 8066407995804334967
+    second: tower_robco_securitron_sheet_8
+  - first:
+      213: -8412592406419880203
+    second: tower_robco_securitron_sheet_9
+  - first:
+      213: -5641996399411884373
+    second: tower_robco_securitron_sheet_10
+  - first:
+      213: -9045697592904166262
+    second: tower_robco_securitron_sheet_11
+  - first:
+      213: 1953007704469650106
+    second: tower_robco_securitron_sheet_12
+  - first:
+      213: -8421091239417093904
+    second: tower_robco_securitron_sheet_13
+  - first:
+      213: -8170168145397839433
+    second: tower_robco_securitron_sheet_14
+  - first:
+      213: 6235362445134061507
+    second: tower_robco_securitron_sheet_15
+  - first:
+      213: -6667268898920141941
+    second: tower_robco_securitron_sheet_16
+  - first:
+      213: -3698934449388788016
+    second: tower_robco_securitron_sheet_17
+  - first:
+      213: -9015996643316432055
+    second: tower_robco_securitron_sheet_18
+  - first:
+      213: 4217441591342929767
+    second: tower_robco_securitron_sheet_19
+  - first:
+      213: 8212146266651558896
+    second: tower_robco_securitron_sheet_20
+  - first:
+      213: 2600591480942453190
+    second: tower_robco_securitron_sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 828
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651dd84bf01714fa0800000000000000
+      internalID: -5818244931318329002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 831
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aceca90d62c72570800000000000000
+      internalID: 8441929800098835620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 828
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9923e4227f3b25dc0800000000000000
+      internalID: -3651658473830206823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 826
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9215db3ce0f19ea40800000000000000
+      internalID: 5397879776654217513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 572
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07772c6c881ddd7f0800000000000000
+      internalID: -586081991107905680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af420aaf649425d0800000000000000
+      internalID: -3088180237154758751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d37f9f1af30207c0800000000000000
+      internalID: -4106715537401220144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 572
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f0c12be86060380800000000000000
+      internalID: -9005503194937422055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77bb943a553a1ff60800000000000000
+      internalID: 8066407995804334967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 572
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6c13737c7704b80800000000000000
+      internalID: -8412592406419880203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 316
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae8505da2a93b1b0800000000000000
+      internalID: -5641996399411884373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 316
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84575527f9377280800000000000000
+      internalID: -9045697592904166262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 316
+        width: 159
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abab384e82a7a1b10800000000000000
+      internalID: 1953007704469650106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 316
+        width: 159
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0e3657226422b80800000000000000
+      internalID: -8421091239417093904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 316
+        width: 162
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b98952fb5bbd9e80800000000000000
+      internalID: -8170168145397839433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 316
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cfd6048b15788650800000000000000
+      internalID: 6235362445134061507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 60
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8bead9d24a1973a0800000000000000
+      internalID: -6667268898920141941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 62
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6e9b057bebaacc0800000000000000
+      internalID: -3698934449388788016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 64
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 943820b52deb0e280800000000000000
+      internalID: -9015996643316432055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 65
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76714f848cc578a30800000000000000
+      internalID: 4217441591342929767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 67
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3015b058767f170800000000000000
+      internalID: 8212146266651558896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tower_robco_securitron_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 69
+        width: 161
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c16b736c28271420800000000000000
+      internalID: 2600591480942453190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      tower_robco_securitron_sheet_0: -5818244931318329002
+      tower_robco_securitron_sheet_1: 8441929800098835620
+      tower_robco_securitron_sheet_10: -5641996399411884373
+      tower_robco_securitron_sheet_11: -9045697592904166262
+      tower_robco_securitron_sheet_12: 1953007704469650106
+      tower_robco_securitron_sheet_13: -8421091239417093904
+      tower_robco_securitron_sheet_14: -8170168145397839433
+      tower_robco_securitron_sheet_15: 6235362445134061507
+      tower_robco_securitron_sheet_16: -6667268898920141941
+      tower_robco_securitron_sheet_17: -3698934449388788016
+      tower_robco_securitron_sheet_18: -9015996643316432055
+      tower_robco_securitron_sheet_19: 4217441591342929767
+      tower_robco_securitron_sheet_2: -3651658473830206823
+      tower_robco_securitron_sheet_20: 8212146266651558896
+      tower_robco_securitron_sheet_21: 2600591480942453190
+      tower_robco_securitron_sheet_3: 5397879776654217513
+      tower_robco_securitron_sheet_4: -586081991107905680
+      tower_robco_securitron_sheet_5: -3088180237154758751
+      tower_robco_securitron_sheet_6: -4106715537401220144
+      tower_robco_securitron_sheet_7: -9005503194937422055
+      tower_robco_securitron_sheet_8: 8066407995804334967
+      tower_robco_securitron_sheet_9: -8412592406419880203
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

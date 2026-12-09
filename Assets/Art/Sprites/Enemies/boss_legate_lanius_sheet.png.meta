@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: 621c225885fc72043ad14d07e1ca3c70
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8119848996794569582
+    second: boss_legate_lanius_sheet_0
+  - first:
+      213: 9164314343866846739
+    second: boss_legate_lanius_sheet_1
+  - first:
+      213: 3072312413204925262
+    second: boss_legate_lanius_sheet_2
+  - first:
+      213: 1438475904260579609
+    second: boss_legate_lanius_sheet_3
+  - first:
+      213: 2572976793760067699
+    second: boss_legate_lanius_sheet_4
+  - first:
+      213: 3483074863922385238
+    second: boss_legate_lanius_sheet_5
+  - first:
+      213: 4817159015593058874
+    second: boss_legate_lanius_sheet_6
+  - first:
+      213: -4230944268790139384
+    second: boss_legate_lanius_sheet_7
+  - first:
+      213: -2311858868861160253
+    second: boss_legate_lanius_sheet_8
+  - first:
+      213: -5823314789819520805
+    second: boss_legate_lanius_sheet_9
+  - first:
+      213: -9098804423432450085
+    second: boss_legate_lanius_sheet_10
+  - first:
+      213: 9180822603005727995
+    second: boss_legate_lanius_sheet_11
+  - first:
+      213: -2626874829554587670
+    second: boss_legate_lanius_sheet_12
+  - first:
+      213: -2647103818852095088
+    second: boss_legate_lanius_sheet_13
+  - first:
+      213: -7954678199569041996
+    second: boss_legate_lanius_sheet_14
+  - first:
+      213: -2483002188233598366
+    second: boss_legate_lanius_sheet_15
+  - first:
+      213: 7662914171206931440
+    second: boss_legate_lanius_sheet_16
+  - first:
+      213: -5075856885612083906
+    second: boss_legate_lanius_sheet_17
+  - first:
+      213: -5873381616865579293
+    second: boss_legate_lanius_sheet_18
+  - first:
+      213: -8098157202276261224
+    second: boss_legate_lanius_sheet_19
+  - first:
+      213: -5588756705976579365
+    second: boss_legate_lanius_sheet_20
+  - first:
+      213: -5460241987439732461
+    second: boss_legate_lanius_sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1593
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c6f34bb50805f80800000000000000
+      internalID: -8119848996794569582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 1598
+        width: 260
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e4334575f2e2f70800000000000000
+      internalID: 9164314343866846739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 1593
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4b4a1cacdb03aa20800000000000000
+      internalID: 3072312413204925262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 1587
+        width: 260
+        height: 399
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 911296ba63e76f310800000000000000
+      internalID: 1438475904260579609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1081
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370746ff2cc05b320800000000000000
+      internalID: 2572976793760067699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 1079
+        width: 270
+        height: 400
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6519f26722e565030800000000000000
+      internalID: 3483074863922385238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 1079
+        width: 270
+        height: 400
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32aefe2a9cf9d240800000000000000
+      internalID: 4817159015593058874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 1081
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806f942aa9aa845c0800000000000000
+      internalID: -4230944268790139384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 2229
+        y: 1079
+        width: 270
+        height: 400
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4b1b68b90aaefd0800000000000000
+      internalID: -2311858868861160253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 2741
+        y: 1079
+        width: 270
+        height: 400
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd867894d0e6f2fa0800000000000000
+      internalID: -5823314789819520805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 569
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf4e8c959d8ab180800000000000000
+      internalID: -9098804423432450085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 569
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4980ee385d86f70800000000000000
+      internalID: 9180822603005727995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 569
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7ebf2a2477b8bd0800000000000000
+      internalID: -2626874829554587670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 569
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09badb90a19934bd0800000000000000
+      internalID: -2647103818852095088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 2239
+        y: 569
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5b42cb25e4b9190800000000000000
+      internalID: -7954678199569041996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 2751
+        y: 569
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a91d15aaa9a8dd0800000000000000
+      internalID: -2483002188233598366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 57
+        width: 260
+        height: 398
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3981fb6d3285a60800000000000000
+      internalID: 7662914171206931440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 48
+        width: 281
+        height: 407
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e350f5a3e0fee89b0800000000000000
+      internalID: -5075856885612083906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 54
+        width: 297
+        height: 390
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eeea68b98e8d7ea0800000000000000
+      internalID: -5873381616865579293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 74
+        width: 357
+        height: 353
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8926d0f2ee09d9f80800000000000000
+      internalID: -8098157202276261224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 2114
+        y: 106
+        width: 402
+        height: 326
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda0f2ce26fb072b0800000000000000
+      internalID: -5588756705976579365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boss_legate_lanius_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 2610
+        y: 148
+        width: 421
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3195bfe87d25934b0800000000000000
+      internalID: -5460241987439732461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      boss_legate_lanius_sheet_0: -8119848996794569582
+      boss_legate_lanius_sheet_1: 9164314343866846739
+      boss_legate_lanius_sheet_10: -9098804423432450085
+      boss_legate_lanius_sheet_11: 9180822603005727995
+      boss_legate_lanius_sheet_12: -2626874829554587670
+      boss_legate_lanius_sheet_13: -2647103818852095088
+      boss_legate_lanius_sheet_14: -7954678199569041996
+      boss_legate_lanius_sheet_15: -2483002188233598366
+      boss_legate_lanius_sheet_16: 7662914171206931440
+      boss_legate_lanius_sheet_17: -5075856885612083906
+      boss_legate_lanius_sheet_18: -5873381616865579293
+      boss_legate_lanius_sheet_19: -8098157202276261224
+      boss_legate_lanius_sheet_2: 3072312413204925262
+      boss_legate_lanius_sheet_20: -5588756705976579365
+      boss_legate_lanius_sheet_21: -5460241987439732461
+      boss_legate_lanius_sheet_3: 1438475904260579609
+      boss_legate_lanius_sheet_4: 2572976793760067699
+      boss_legate_lanius_sheet_5: 3483074863922385238
+      boss_legate_lanius_sheet_6: 4817159015593058874
+      boss_legate_lanius_sheet_7: -4230944268790139384
+      boss_legate_lanius_sheet_8: -2311858868861160253
+      boss_legate_lanius_sheet_9: -5823314789819520805
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

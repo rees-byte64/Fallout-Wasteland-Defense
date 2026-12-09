@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: 5c7b350a66f45fe4eaf048943f81ec08
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4221310296913419162
+    second: hero_boone_sheet_0
+  - first:
+      213: -1134486337233975031
+    second: hero_boone_sheet_1
+  - first:
+      213: 7877675104757294318
+    second: hero_boone_sheet_2
+  - first:
+      213: 3915199065829049623
+    second: hero_boone_sheet_3
+  - first:
+      213: -8532956340060986172
+    second: hero_boone_sheet_4
+  - first:
+      213: -9089528495126600567
+    second: hero_boone_sheet_5
+  - first:
+      213: 7548011754464270357
+    second: hero_boone_sheet_6
+  - first:
+      213: 5535519754100286837
+    second: hero_boone_sheet_7
+  - first:
+      213: 2418852937288470765
+    second: hero_boone_sheet_8
+  - first:
+      213: 3276939940234399309
+    second: hero_boone_sheet_9
+  - first:
+      213: 8536856152875149581
+    second: hero_boone_sheet_10
+  - first:
+      213: 2836329529233424806
+    second: hero_boone_sheet_11
+  - first:
+      213: 348930317716764061
+    second: hero_boone_sheet_12
+  - first:
+      213: -2389391086382221604
+    second: hero_boone_sheet_13
+  - first:
+      213: -6542028709689654496
+    second: hero_boone_sheet_14
+  - first:
+      213: 1553475452059756006
+    second: hero_boone_sheet_15
+  - first:
+      213: -422455168124821778
+    second: hero_boone_sheet_16
+  - first:
+      213: 5452688271064918752
+    second: hero_boone_sheet_17
+  - first:
+      213: -23679647374934304
+    second: hero_boone_sheet_18
+  - first:
+      213: -4109953248115072197
+    second: hero_boone_sheet_19
+  - first:
+      213: -3901146295274812293
+    second: hero_boone_sheet_20
+  - first:
+      213: -7930160659511565320
+    second: hero_boone_sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hero_boone_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 795
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664e6c186a4ea65c0800000000000000
+      internalID: -4221310296913419162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 798
+        width: 131
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90982a2efae7140f0800000000000000
+      internalID: -1134486337233975031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 795
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee42ff225cf135d60800000000000000
+      internalID: 7877675104757294318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 793
+        width: 131
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7158ea78ec4955630800000000000000
+      internalID: 3915199065829049623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 539
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c46fb21b69d49980800000000000000
+      internalID: -8532956340060986172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 538
+        width: 136
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9842038fdf18bd180800000000000000
+      internalID: -9089528495126600567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 538
+        width: 136
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518d05913bcefb860800000000000000
+      internalID: 7548011754464270357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 539
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5752e4e43ed12dc40800000000000000
+      internalID: 5535519754100286837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 538
+        width: 136
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de05dfa4eed719120800000000000000
+      internalID: 2418852937288470765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 538
+        width: 136
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e06ff73870a7d20800000000000000
+      internalID: 3276939940234399309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d092bbad071097670800000000000000
+      internalID: 8536856152875149581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1c8e7edaaac5720800000000000000
+      internalID: 2836329529233424806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d953fd67646a7d400800000000000000
+      internalID: 348930317716764061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd6f3ba677d27ded0800000000000000
+      internalID: -2389391086382221604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0238a88bc8b0635a0800000000000000
+      internalID: -6542028709689654496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 283
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5af4761bd0f8510800000000000000
+      internalID: 1553475452059756006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 27
+        width: 131
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eee546a4343232af0800000000000000
+      internalID: -422455168124821778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 23
+        width: 143
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea63cbc717dbab40800000000000000
+      internalID: 5452688271064918752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 26
+        width: 151
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee7fc57c7fdbaff0800000000000000
+      internalID: -23679647374934304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 36
+        width: 181
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3363aadb4386f6c0800000000000000
+      internalID: -4109953248115072197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 52
+        width: 203
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c40551d185cd9c0800000000000000
+      internalID: -3901146295274812293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hero_boone_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 73
+        width: 213
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3290e55e862f190800000000000000
+      internalID: -7930160659511565320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hero_boone_sheet_0: -4221310296913419162
+      hero_boone_sheet_1: -1134486337233975031
+      hero_boone_sheet_10: 8536856152875149581
+      hero_boone_sheet_11: 2836329529233424806
+      hero_boone_sheet_12: 348930317716764061
+      hero_boone_sheet_13: -2389391086382221604
+      hero_boone_sheet_14: -6542028709689654496
+      hero_boone_sheet_15: 1553475452059756006
+      hero_boone_sheet_16: -422455168124821778
+      hero_boone_sheet_17: 5452688271064918752
+      hero_boone_sheet_18: -23679647374934304
+      hero_boone_sheet_19: -4109953248115072197
+      hero_boone_sheet_2: 7877675104757294318
+      hero_boone_sheet_20: -3901146295274812293
+      hero_boone_sheet_21: -7930160659511565320
+      hero_boone_sheet_3: 3915199065829049623
+      hero_boone_sheet_4: -8532956340060986172
+      hero_boone_sheet_5: -9089528495126600567
+      hero_boone_sheet_6: 7548011754464270357
+      hero_boone_sheet_7: 5535519754100286837
+      hero_boone_sheet_8: 2418852937288470765
+      hero_boone_sheet_9: 3276939940234399309
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

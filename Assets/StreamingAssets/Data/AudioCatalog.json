@@ -1,0 +1,28 @@
+{
+  "clips": [
+    {
+      "id": "ballistic",
+      "fallback": "ballistic"
+    },
+    {
+      "id": "energy",
+      "fallback": "energy"
+    },
+    {
+      "id": "explosion",
+      "fallback": "explosion"
+    },
+    {
+      "id": "build",
+      "fallback": "build"
+    },
+    {
+      "id": "victory",
+      "fallback": "victory"
+    },
+    {
+      "id": "defeat",
+      "fallback": "defeat"
+    }
+  ]
+}

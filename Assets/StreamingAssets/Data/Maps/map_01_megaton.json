@@ -1,0 +1,197 @@
+{
+  "id": "map_01_megaton",
+  "name": "Megaton Gate",
+  "assetId": "map_01_megaton",
+  "startingCaps": 300,
+  "lives": 20,
+  "waves": [
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_raider",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_ghoul",
+          "count": 8
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_raider",
+          "count": 8
+        },
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 5
+        },
+        {
+          "enemyId": "enemy_super_mutant_brute",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "region": "Capital Wasteland",
+  "briefing": "Hold the crater road against three waves.",
+  "cropTop": 0.014,
+  "cropBottom": 0.048,
+  "lanes": [
+    {
+      "name": "Crater road",
+      "length": 11.5,
+      "points": [
+        {
+          "x": 0.232,
+          "y": 0.045
+        },
+        {
+          "x": 0.312,
+          "y": 0.088
+        },
+        {
+          "x": 0.365,
+          "y": 0.14
+        },
+        {
+          "x": 0.402,
+          "y": 0.178
+        },
+        {
+          "x": 0.476,
+          "y": 0.21
+        },
+        {
+          "x": 0.58,
+          "y": 0.242
+        },
+        {
+          "x": 0.628,
+          "y": 0.285
+        },
+        {
+          "x": 0.605,
+          "y": 0.318
+        },
+        {
+          "x": 0.525,
+          "y": 0.351
+        },
+        {
+          "x": 0.421,
+          "y": 0.384
+        },
+        {
+          "x": 0.339,
+          "y": 0.42
+        },
+        {
+          "x": 0.311,
+          "y": 0.46
+        },
+        {
+          "x": 0.352,
+          "y": 0.498
+        },
+        {
+          "x": 0.449,
+          "y": 0.53
+        },
+        {
+          "x": 0.544,
+          "y": 0.566
+        },
+        {
+          "x": 0.618,
+          "y": 0.613
+        },
+        {
+          "x": 0.61,
+          "y": 0.646
+        },
+        {
+          "x": 0.535,
+          "y": 0.676
+        },
+        {
+          "x": 0.458,
+          "y": 0.709
+        },
+        {
+          "x": 0.442,
+          "y": 0.745
+        },
+        {
+          "x": 0.46,
+          "y": 0.778
+        },
+        {
+          "x": 0.491,
+          "y": 0.814
+        },
+        {
+          "x": 0.519,
+          "y": 0.849
+        }
+      ]
+    }
+  ],
+  "foundations": [
+    {
+      "point": {
+        "x": 0.711,
+        "y": 0.187
+      },
+      "coverage": [
+        1.8
+      ]
+    },
+    {
+      "point": {
+        "x": 0.283,
+        "y": 0.312
+      },
+      "coverage": [
+        3.8
+      ]
+    },
+    {
+      "point": {
+        "x": 0.709,
+        "y": 0.456
+      },
+      "coverage": [
+        5.8
+      ]
+    },
+    {
+      "point": {
+        "x": 0.253,
+        "y": 0.617
+      },
+      "coverage": [
+        7.8
+      ]
+    },
+    {
+      "point": {
+        "x": 0.772,
+        "y": 0.725
+      },
+      "coverage": [
+        9.8
+      ]
+    }
+  ],
+  "shortName": "Megaton"
+}

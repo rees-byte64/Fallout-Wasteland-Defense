@@ -1,0 +1,730 @@
+fileFormatVersion: 2
+guid: eb54b77e3b55e1e44a08c22d6a51235d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2382968315620742737
+    second: enemy_albino_radscorpion_sheet_0
+  - first:
+      213: -6077385464546314054
+    second: enemy_albino_radscorpion_sheet_1
+  - first:
+      213: 3976090535934412497
+    second: enemy_albino_radscorpion_sheet_2
+  - first:
+      213: -9020984340848656726
+    second: enemy_albino_radscorpion_sheet_3
+  - first:
+      213: -2266784583374599345
+    second: enemy_albino_radscorpion_sheet_4
+  - first:
+      213: 986813372703213924
+    second: enemy_albino_radscorpion_sheet_5
+  - first:
+      213: -5633143275630874773
+    second: enemy_albino_radscorpion_sheet_6
+  - first:
+      213: 6732979128708090133
+    second: enemy_albino_radscorpion_sheet_7
+  - first:
+      213: -7085385020689596792
+    second: enemy_albino_radscorpion_sheet_8
+  - first:
+      213: 3154665514332387684
+    second: enemy_albino_radscorpion_sheet_9
+  - first:
+      213: 5733288066856264728
+    second: enemy_albino_radscorpion_sheet_10
+  - first:
+      213: 3467841875567612868
+    second: enemy_albino_radscorpion_sheet_11
+  - first:
+      213: -4357530736684361771
+    second: enemy_albino_radscorpion_sheet_12
+  - first:
+      213: -6377510454046979881
+    second: enemy_albino_radscorpion_sheet_13
+  - first:
+      213: 1361715174522687723
+    second: enemy_albino_radscorpion_sheet_14
+  - first:
+      213: -5494790170075807926
+    second: enemy_albino_radscorpion_sheet_15
+  - first:
+      213: -2171732101713428228
+    second: enemy_albino_radscorpion_sheet_16
+  - first:
+      213: -9137740186875473161
+    second: enemy_albino_radscorpion_sheet_17
+  - first:
+      213: -8488829543675178307
+    second: enemy_albino_radscorpion_sheet_18
+  - first:
+      213: 3926164271351640107
+    second: enemy_albino_radscorpion_sheet_19
+  - first:
+      213: -1373628053653067905
+    second: enemy_albino_radscorpion_sheet_20
+  - first:
+      213: 8752969623987745858
+    second: enemy_albino_radscorpion_sheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 820
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156d59bbe01021120800000000000000
+      internalID: 2382968315620742737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 823
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8389e8e1ac8aba0800000000000000
+      internalID: -6077385464546314054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 820
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6c925b649ed2730800000000000000
+      internalID: 3976090535934412497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 818
+        width: 198
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaeba5789860fc280800000000000000
+      internalID: -9020984340848656726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 564
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b00ad6e63ca80e0800000000000000
+      internalID: -2266784583374599345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 564
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469849bb88dd1bd00800000000000000
+      internalID: 986813372703213924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 564
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f2427590e03d1b0800000000000000
+      internalID: -5633143275630874773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 564
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519c3ce38d8507d50800000000000000
+      internalID: 6732979128708090133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 564
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e3ce81dd7abad90800000000000000
+      internalID: -7085385020689596792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 564
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469f4f6329f97cb20800000000000000
+      internalID: 3154665514332387684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 308
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81424fbde1bb09f40800000000000000
+      internalID: 5733288066856264728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 308
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c39e6affcf302030800000000000000
+      internalID: 3467841875567612868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 308
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d71516d1e0f683c0800000000000000
+      internalID: -4357530736684361771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 308
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8803318088e77a0800000000000000
+      internalID: -6377510454046979881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 308
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be01fae8cb8c5e210800000000000000
+      internalID: 1361715174522687723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 308
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fb255f3759eb3b0800000000000000
+      internalID: -5494790170075807926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 52
+        width: 198
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf00f0ae8257cd1e0800000000000000
+      internalID: -2171732101713428228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 42
+        width: 187
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2d97fb6b9303180800000000000000
+      internalID: -9137740186875473161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 37
+        width: 171
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2566a718e913a80800000000000000
+      internalID: -8488829543675178307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 38
+        width: 170
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20beb36a998c7630800000000000000
+      internalID: 3926164271351640107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 44
+        width: 158
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f776f702094efece0800000000000000
+      internalID: -1373628053653067905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: enemy_albino_radscorpion_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 38
+        width: 143
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244f29f6f7bc87970800000000000000
+      internalID: 8752969623987745858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      enemy_albino_radscorpion_sheet_0: 2382968315620742737
+      enemy_albino_radscorpion_sheet_1: -6077385464546314054
+      enemy_albino_radscorpion_sheet_10: 5733288066856264728
+      enemy_albino_radscorpion_sheet_11: 3467841875567612868
+      enemy_albino_radscorpion_sheet_12: -4357530736684361771
+      enemy_albino_radscorpion_sheet_13: -6377510454046979881
+      enemy_albino_radscorpion_sheet_14: 1361715174522687723
+      enemy_albino_radscorpion_sheet_15: -5494790170075807926
+      enemy_albino_radscorpion_sheet_16: -2171732101713428228
+      enemy_albino_radscorpion_sheet_17: -9137740186875473161
+      enemy_albino_radscorpion_sheet_18: -8488829543675178307
+      enemy_albino_radscorpion_sheet_19: 3926164271351640107
+      enemy_albino_radscorpion_sheet_2: 3976090535934412497
+      enemy_albino_radscorpion_sheet_20: -1373628053653067905
+      enemy_albino_radscorpion_sheet_21: 8752969623987745858
+      enemy_albino_radscorpion_sheet_3: -9020984340848656726
+      enemy_albino_radscorpion_sheet_4: -2266784583374599345
+      enemy_albino_radscorpion_sheet_5: 986813372703213924
+      enemy_albino_radscorpion_sheet_6: -5633143275630874773
+      enemy_albino_radscorpion_sheet_7: 6732979128708090133
+      enemy_albino_radscorpion_sheet_8: -7085385020689596792
+      enemy_albino_radscorpion_sheet_9: 3154665514332387684
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

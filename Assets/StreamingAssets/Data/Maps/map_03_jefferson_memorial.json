@@ -1,0 +1,484 @@
+{
+  "id": "map_03_jefferson_memorial",
+  "name": "Jefferson Memorial",
+  "assetId": "map_03_jefferson_memorial",
+  "region": "Capital Wasteland",
+  "briefing": "Hold both promenade lanes, then stop the Behemoth at the waterworks.",
+  "startingCaps": 370,
+  "lives": 20,
+  "cropTop": 0.015,
+  "cropBottom": 0.052,
+  "waves": [
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_raider",
+          "count": 4,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_ghoul",
+          "count": 5,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_raider",
+          "count": 3,
+          "lane": 0
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_ghoul",
+          "count": 4,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_raider",
+          "count": 5,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 2,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_ghoul",
+          "count": 3,
+          "lane": 0
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 3,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_raider",
+          "count": 5,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 3,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_raider",
+          "count": 4,
+          "lane": 0
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_ghoul",
+          "count": 7,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 5,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_ghoul",
+          "count": 6,
+          "lane": 1
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 4,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 5,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_ghoul",
+          "count": 6,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_raider",
+          "count": 4,
+          "lane": 0
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 5,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 6,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_raider",
+          "count": 7,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 3,
+          "lane": 1
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_ghoul",
+          "count": 9,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 7,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 6,
+          "lane": 1
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 7,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 7,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 4,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_raider",
+          "count": 5,
+          "lane": 0
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 6,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 7,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 7,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_ghoul",
+          "count": 5,
+          "lane": 0
+        }
+      ]
+    },
+    {
+      "spawns": [
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 6,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 5,
+          "lane": 0
+        },
+        {
+          "enemyId": "boss_behemoth",
+          "count": 1,
+          "lane": 0
+        },
+        {
+          "enemyId": "enemy_mirelurk",
+          "count": 6,
+          "lane": 1
+        },
+        {
+          "enemyId": "enemy_super_mutant",
+          "count": 3,
+          "lane": 0
+        }
+      ]
+    }
+  ],
+  "lanes": [
+    {
+      "name": "West promenade",
+      "length": 12.8,
+      "points": [
+        {
+          "x": 0.073,
+          "y": 0.024
+        },
+        {
+          "x": 0.135,
+          "y": 0.06
+        },
+        {
+          "x": 0.153,
+          "y": 0.103
+        },
+        {
+          "x": 0.123,
+          "y": 0.147
+        },
+        {
+          "x": 0.111,
+          "y": 0.188
+        },
+        {
+          "x": 0.129,
+          "y": 0.23
+        },
+        {
+          "x": 0.167,
+          "y": 0.268
+        },
+        {
+          "x": 0.196,
+          "y": 0.311
+        },
+        {
+          "x": 0.203,
+          "y": 0.352
+        },
+        {
+          "x": 0.212,
+          "y": 0.393
+        },
+        {
+          "x": 0.246,
+          "y": 0.437
+        },
+        {
+          "x": 0.304,
+          "y": 0.469
+        },
+        {
+          "x": 0.382,
+          "y": 0.501
+        },
+        {
+          "x": 0.464,
+          "y": 0.532
+        },
+        {
+          "x": 0.501,
+          "y": 0.553
+        },
+        {
+          "x": 0.501,
+          "y": 0.597
+        },
+        {
+          "x": 0.501,
+          "y": 0.642
+        },
+        {
+          "x": 0.501,
+          "y": 0.662
+        }
+      ]
+    },
+    {
+      "name": "East promenade",
+      "length": 12.8,
+      "points": [
+        {
+          "x": 0.928,
+          "y": 0.024
+        },
+        {
+          "x": 0.865,
+          "y": 0.06
+        },
+        {
+          "x": 0.85,
+          "y": 0.103
+        },
+        {
+          "x": 0.878,
+          "y": 0.147
+        },
+        {
+          "x": 0.893,
+          "y": 0.188
+        },
+        {
+          "x": 0.875,
+          "y": 0.23
+        },
+        {
+          "x": 0.838,
+          "y": 0.268
+        },
+        {
+          "x": 0.815,
+          "y": 0.311
+        },
+        {
+          "x": 0.803,
+          "y": 0.352
+        },
+        {
+          "x": 0.79,
+          "y": 0.393
+        },
+        {
+          "x": 0.746,
+          "y": 0.437
+        },
+        {
+          "x": 0.688,
+          "y": 0.469
+        },
+        {
+          "x": 0.617,
+          "y": 0.501
+        },
+        {
+          "x": 0.534,
+          "y": 0.532
+        },
+        {
+          "x": 0.501,
+          "y": 0.553
+        },
+        {
+          "x": 0.501,
+          "y": 0.597
+        },
+        {
+          "x": 0.501,
+          "y": 0.642
+        },
+        {
+          "x": 0.501,
+          "y": 0.662
+        }
+      ]
+    }
+  ],
+  "foundations": [
+    {
+      "point": {
+        "x": 0.256,
+        "y": 0.115
+      },
+      "coverage": [
+        1.45,
+        -1
+      ]
+    },
+    {
+      "point": {
+        "x": 0.209,
+        "y": 0.198
+      },
+      "coverage": [
+        3.13,
+        -1
+      ]
+    },
+    {
+      "point": {
+        "x": 0.327,
+        "y": 0.397
+      },
+      "coverage": [
+        6.86,
+        -1
+      ]
+    },
+    {
+      "point": {
+        "x": 0.741,
+        "y": 0.115
+      },
+      "coverage": [
+        -1,
+        1.45
+      ]
+    },
+    {
+      "point": {
+        "x": 0.79,
+        "y": 0.198
+      },
+      "coverage": [
+        -1,
+        3.13
+      ]
+    },
+    {
+      "point": {
+        "x": 0.676,
+        "y": 0.398
+      },
+      "coverage": [
+        -1,
+        6.86
+      ]
+    },
+    {
+      "point": {
+        "x": 0.304,
+        "y": 0.552
+      },
+      "coverage": [
+        11.1,
+        11.1
+      ]
+    },
+    {
+      "point": {
+        "x": 0.687,
+        "y": 0.552
+      },
+      "coverage": [
+        11.1,
+        11.1
+      ]
+    }
+  ],
+  "shortName": "Memorial"
+}

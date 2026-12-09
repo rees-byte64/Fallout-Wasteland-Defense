@@ -1,0 +1,28 @@
+{
+  "heroes": [
+    {
+      "id": "hero_fawkes",
+      "name": "Fawkes",
+      "ability": "Gatling Overdrive",
+      "assetId": "hero_fawkes"
+    },
+    {
+      "id": "hero_boone",
+      "name": "Craig Boone",
+      "ability": "Spotter's Execute",
+      "assetId": "hero_boone"
+    },
+    {
+      "id": "hero_veronica",
+      "name": "Veronica",
+      "ability": "Power Fist Shockwave",
+      "assetId": "hero_veronica"
+    },
+    {
+      "id": "hero_ede",
+      "name": "ED-E",
+      "ability": "EMP Pulse",
+      "assetId": "hero_ede"
+    }
+  ]
+}

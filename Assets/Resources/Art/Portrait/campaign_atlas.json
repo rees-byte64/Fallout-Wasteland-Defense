@@ -1,0 +1,32 @@
+{
+  "sprites": [
+    {
+      "id": "boss_mirelurk_king",
+      "x": 12,
+      "y": 12,
+      "width": 365,
+      "height": 475
+    },
+    {
+      "id": "boss_behemoth",
+      "x": 524,
+      "y": 12,
+      "width": 463,
+      "height": 475
+    },
+    {
+      "id": "boss_powder_ganger_demolisher",
+      "x": 12,
+      "y": 524,
+      "width": 283,
+      "height": 475
+    },
+    {
+      "id": "enemy_molerat",
+      "x": 524,
+      "y": 524,
+      "width": 475,
+      "height": 376
+    }
+  ]
+}
